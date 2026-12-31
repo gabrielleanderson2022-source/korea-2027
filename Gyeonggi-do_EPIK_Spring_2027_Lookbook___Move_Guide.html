@@ -1,0 +1,3582 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="🇰🇷 Korea 2027" />
+  <title>🇰🇷 Gyeonggi-do EPIK Spring 2027 Lookbook &amp; Move Guide | @Gabbyunfiltered</title>
+
+  <!-- Google Fonts: Cormorant Garamond / Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            surface: '#FFFFFF',
+            borderWarm: '#E8E2D9',
+            charcoal: '#1F1E1C',
+            muted: '#6E685F',
+            terracotta: '#8C5E4A',
+            sage: '#6B7B6E',
+            camel: '#C4A482',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 4px 20px rgba(31, 30, 28, 0.04)',
+            editorialHover: '0 10px 28px rgba(31, 30, 28, 0.07)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle custom scrollbar and transitions */
+    body {
+      background-color: #E7ECE7;
+      color: #1F1E1C;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Custom Accordion Animation */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.3s ease;
+      opacity: 0;
+    }
+    .accordion-item.open .accordion-content {
+      opacity: 1;
+    }
+    .accordion-item.open .accordion-icon {
+      transform: rotate(180deg);
+    }
+    .accordion-icon {
+      transition: transform 0.3s ease;
+    }
+
+    /* Custom Checkbox */
+    .custom-checkbox:checked {
+      background-color: #6B7B6E;
+      border-color: #6B7B6E;
+      background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+      background-size: 100% 100%;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+<body class="bg-cream text-charcoal selection:bg-camel/30 selection:text-charcoal">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="font-editorial text-lg sm:text-xl font-semibold tracking-tight text-charcoal whitespace-nowrap">
+        Gabby in Korea <span class="text-terracotta font-normal italic text-base ml-1 hidden sm:inline">@Gabbyunfiltered</span>
+      </a>
+
+      <!-- Anchor Navigation -->
+      <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-1">
+        <button type="button" id="korea-mode-toggle" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-terracotta text-white hover:opacity-90 transition whitespace-nowrap">
+          ✈️ Pre-Move Mode
+        </button>
+        <a href="#zodiac" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">2027 &amp; Colors</a>
+        <a href="#lookbook" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Store &amp; Lookbook</a>
+        <a href="#youtube" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">YouTube</a>
+        <a href="#growth" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Growth &amp; Zen</a>
+        <a href="#calendar" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Calendar</a>
+        <a href="#study" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Study Journal</a>
+        <a href="#health" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Health</a>
+        <a href="#savings" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Savings</a>
+        <a href="#cash" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Cash &amp; eSIM</a>
+        <a href="#budget" class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal hover:bg-borderWarm/50 transition whitespace-nowrap">Budget</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+
+    <!-- In-Korea Bucket List Mode Banner (Auto-activates Feb 19, 2027 or via toggle) -->
+    <section id="in-korea-bucket-section" class="hidden pt-10 pb-6">
+      <div class="bg-[#2D3B32] text-cream rounded-3xl p-6 sm:p-8 shadow-editorial space-y-6 border border-sage/40">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/15 pb-5">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-camel font-semibold">🇰🇷 You Made It! &bull; 한국 생활 버킷리스트</p>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-white mt-1">In-Korea Integrated Life &amp; Bucket List</h2>
+            <p class="text-xs text-cream/75 mt-1">Auto-activates Feb 19, 2027 &bull; Everyday Korean dishes, 5 matcha ratings, local neighborhoods &amp; international trips.</p>
+          </div>
+          <span id="bucket-count-badge" class="shrink-0 self-start sm:self-center px-4 py-1.5 rounded-full bg-terracotta text-white text-xs font-semibold">0 / 28 Done</span>
+        </div>
+
+        <!-- Category Tabs for Massive Bucket List -->
+        <div id="bucket-filter-tabs" class="flex flex-wrap gap-2"></div>
+
+        <!-- Interactive 5 Matcha Spots Rater -->
+        <div id="matcha-rater-wrap" class="bg-white/5 border border-white/15 rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <p class="text-[11px] uppercase tracking-widest text-camel font-semibold">🍵 Matcha Crawl &bull; 말차 맛집 5곳 평가</p>
+              <p class="text-xs text-cream/80">Try 5 matcha spots across Gyeonggi-do &amp; Seoul, name them, and rate each out of 5 stars.</p>
+            </div>
+            <span id="matcha-count-badge" class="text-xs font-semibold text-sage bg-white/90 px-3 py-1 rounded-full">0 / 5 Rated</span>
+          </div>
+          <div id="matcha-spots-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        </div>
+
+        <div id="bucket-list-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- Restored: 2027 Year of the Goat & Lucky Prosperity Colors Section -->
+    <section id="zodiac" class="py-12 scroll-mt-20">
+      <div class="bg-[#38473D] text-cream rounded-3xl p-6 sm:p-10 shadow-editorial border border-sage/40 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/15 pb-6">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-camel font-semibold mb-1">Korean Zodiac &amp; Prosperity Palette &bull; 양띠 (Yang-tti)</p>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-white">2003 Water Goat &rarr; 2027 Fire Goat</h2>
+            <p class="text-xs text-cream/75 mt-1">계미년 (Gye-mi-nyeon) meets 정미년 (Jeong-mi-nyeon) &bull; Your Ben Ming Nian / zodiac return year</p>
+          </div>
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-terracotta text-white text-xs font-semibold self-start md:self-auto">
+            Lucky Colors Active
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-5 space-y-2">
+            <p class="text-[11px] uppercase tracking-widest text-camel font-semibold">What Your Return Year Means</p>
+            <p class="text-sm text-cream/90 leading-relaxed">
+              You were born in <strong>2003 (Year of the Water Goat / Black Goat)</strong>, and <strong>2027 is the Year of the Fire Goat</strong>. In Korean &amp; East Asian tradition, moving to a new country during your zodiac year brings bold energy, growth, and transformation—Water meets Fire, creating steam and momentum.
+            </p>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-5 space-y-2">
+            <p class="text-[11px] uppercase tracking-widest text-camel font-semibold">How to Thrive in 2027</p>
+            <ul class="text-sm text-cream/90 space-y-1.5 list-disc pl-4">
+              <li>Wear <strong>green, sage, and terracotta/warm red</strong> for grounding and prosperity.</li>
+              <li>Stay steady during early transitions—slow, consistent steps beat rushing.</li>
+              <li>Honor Korean etiquette: two-handed exchanges, indoor slippers (<em>sil-nae-hwa</em>), and greeting elders first.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Lucky Prosperity Color Swatches -->
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-camel font-semibold mb-3">Your Lucky Prosperity Palette (Built Into This Guide)</p>
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+            <div class="rounded-2xl p-3.5 bg-[#6B7B6E] text-white border border-white/20">
+              <p class="font-editorial text-sm font-semibold">Sage Green</p>
+              <p class="text-[10px] opacity-85">#6B7B6E &bull; Calm &amp; Harmony</p>
+            </div>
+            <div class="rounded-2xl p-3.5 bg-[#38473D] text-white border border-white/20">
+              <p class="font-editorial text-sm font-semibold">Deep Forest</p>
+              <p class="text-[10px] opacity-85">#38473D &bull; Grounding</p>
+            </div>
+            <div class="rounded-2xl p-3.5 bg-[#8C5E4A] text-white border border-white/20">
+              <p class="font-editorial text-sm font-semibold">Terracotta</p>
+              <p class="text-[10px] opacity-85">#8C5E4A &bull; Prosperity &amp; Fire</p>
+            </div>
+            <div class="rounded-2xl p-3.5 bg-[#C4A482] text-charcoal border border-white/20">
+              <p class="font-editorial text-sm font-semibold">Warm Camel</p>
+              <p class="text-[10px] opacity-80">#C4A482 &bull; Earth Stability</p>
+            </div>
+            <div class="rounded-2xl p-3.5 bg-[#FAF8F5] text-charcoal border border-borderWarm">
+              <p class="font-editorial text-sm font-semibold">Soft Cream</p>
+              <p class="text-[10px] text-muted">#FAF8F5 &bull; Accent Light</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Hero Section -->
+    <section class="pt-14 pb-12 sm:pt-20 sm:pb-16 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface border border-borderWarm shadow-editorial text-xs font-medium tracking-widest uppercase text-terracotta mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+        EPIK Spring 2027 &bull; 경기도 (Gyeonggi-do)
+      </div>
+
+      <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-charcoal max-w-4xl mx-auto leading-[1.12] mb-3">
+        The Korea Move Lookbook <span class="italic text-terracotta">&amp;</span> Master Guide
+      </h1>
+      <p class="text-xs sm:text-sm text-terracotta font-medium mb-5">
+        한국 이사 룩북 &amp; 준비 가이드 &bull; <span class="italic text-muted">Han-guk i-sa ruk-buk &amp; jun-bi ga-i-deu</span>
+      </p>
+
+      <p class="text-muted text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-12">
+        Everything you need for your February 17, 2027 departure—shop your wardrobe, tech, and essential documents with live remaining balances, log your daily Korean study streak, and track your Month 1 budget.
+      </p>
+
+      <!-- Quick Stats Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto text-left">
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial">
+          <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Flight Departure</p>
+          <p class="font-editorial text-xl font-semibold text-charcoal">Feb 17, 2027</p>
+          <p class="text-xs text-sage mt-1 font-medium">DL2909 / DL0189 &bull; CMH &rarr; ICN</p>
+        </div>
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial">
+          <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Contract Start</p>
+          <p class="font-editorial text-xl font-semibold text-charcoal">Feb 26, 2027</p>
+          <p class="text-xs text-muted mt-1">Gyeonggi-do &bull; Level 2</p>
+        </div>
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial">
+          <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Already Done</p>
+          <p class="font-editorial text-xl font-semibold text-sage">$0 Left</p>
+          <p class="text-xs text-muted mt-1">On flight, E-2 visa &amp; 2 checked bags</p>
+        </div>
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial">
+          <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Net Month 1 Pay</p>
+          <p class="font-editorial text-xl font-semibold text-terracotta">~₩4.07M</p>
+          <p class="text-xs text-muted mt-1">Approx. ~$3,050 USD take-home</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- Korean Growth Journal, Quote of the Day, Voice Reflection & Daily Zen -->
+    <section id="growth" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium mb-1">Mindset &amp; Reflection &bull; 성장 일기 (Seong-jang il-gi)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Korean Growth Journal &amp; Daily Reset</h2>
+        <p class="text-xs text-muted mt-1">마음 준비 &amp; 명상 &bull; <span class="italic">Ma-eum jun-bi &amp; myeong-sang</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+          Real questions for the emotional side of moving abroad—no pressure to read Korean yet. Speak or type your thoughts, grab today's tiny homework assignment, and take 2 minutes to breathe.
+        </p>
+      </div>
+
+      <!-- Daily Korean Proverb / Quote Banner -->
+      <div class="max-w-5xl mx-auto mb-6 bg-charcoal text-cream rounded-3xl p-6 sm:p-8 shadow-editorial flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+        <div class="space-y-1.5">
+          <p class="text-[11px] uppercase tracking-widest text-camel font-semibold">Quote of the Day &bull; 오늘의 명언 (O-neul-ui myeong-eon)</p>
+          <p id="daily-quote-ko" class="font-editorial text-2xl sm:text-3xl font-medium text-white">천리길도 한 걸음부터</p>
+          <p id="daily-quote-rom" class="text-xs text-camel italic">Cheon-ri-gil-do han geo-reum-bu-teo</p>
+          <p id="daily-quote-en" class="text-sm text-cream/85 pt-1">&ldquo;A journey of a thousand miles begins with a single step.&rdquo;</p>
+        </div>
+        <button type="button" id="next-quote-btn" class="shrink-0 self-start sm:self-center px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-xs font-medium text-cream border border-white/15 transition">
+          Next Quote &rarr;
+        </button>
+        <div class="flex flex-wrap gap-2 shrink-0 self-start sm:self-center">
+          <button type="button" id="speak-quote-btn" class="px-4 py-2 rounded-full bg-camel/90 hover:bg-camel text-charcoal text-xs font-semibold transition">
+            🔊 Hear Quote
+          </button>
+          <button type="button" id="practice-quote-btn" class="px-4 py-2 rounded-full bg-sage hover:opacity-90 text-white text-xs font-semibold transition">
+            🎙️ Practice Speaking
+          </button>
+        </div>
+      </div>
+      <div id="speech-coach-feedback" class="hidden max-w-5xl mx-auto -mt-3 mb-6 bg-sage/10 border border-sage/40 rounded-2xl px-5 py-3 text-xs sm:text-sm text-charcoal"></div>
+
+      <!-- Daily Quote Phone Notification Helper -->
+      <div class="max-w-5xl mx-auto -mt-3 mb-8 bg-surface border border-borderWarm rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-editorial">
+        <div class="space-y-1">
+          <p class="text-[11px] uppercase tracking-widest text-terracotta font-semibold">🔔 Daily Quote Phone Notification</p>
+          <p class="text-xs text-muted leading-relaxed">
+            Want today's Korean quote on your iPhone lock screen? Tap <strong class="text-charcoal">Send Test Notification</strong> below, or set up a 1-minute <strong class="text-charcoal">Apple Shortcuts → Automation → Time of Day (8:00 AM)</strong> to show a daily Korean proverb notification even when Safari is closed!
+          </p>
+        </div>
+        <button type="button" id="quote-notify-btn" class="shrink-0 self-start sm:self-center px-4 py-2 rounded-full bg-sage text-white text-xs font-semibold hover:opacity-90 transition">
+          🔔 Test Notification
+        </button>
+      </div>
+
+          <!-- Prompt & Homework Card -->
+          <div class="bg-cream/60 border border-borderWarm rounded-2xl p-4 sm:p-5 space-y-3">
+            <p class="text-[11px] uppercase tracking-widest text-muted font-semibold">Today's Real Question</p>
+            <p id="growth-prompt-text" class="font-editorial text-xl text-charcoal leading-snug">
+              How will you handle the first wave of culture shock or loneliness when everything feels unfamiliar?
+            </p>
+            <div class="pt-3 border-t border-borderWarm/80">
+              <p class="text-[11px] uppercase tracking-widest text-sage font-semibold mb-1">Mini Homework &bull; 오늘의 숙제 (O-neul-ui suk-je)</p>
+              <p id="growth-homework-text" class="text-xs sm:text-sm text-muted leading-relaxed">
+                Write down 3 low-energy comforts (a show, a snack, a playlist, or a friend to FaceTime) you can lean on during a hard week in Gyeonggi-do.
+              </p>
+            </div>
+          </div>
+
+          <!-- Voice Reflection / Low-Pressure English Speech Practice -->
+          <div class="space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <label for="growth-textarea" class="text-[11px] uppercase tracking-widest text-muted font-semibold">Your Reflection (Type or Talk)</label>
+              <div class="flex items-center gap-2">
+                <button type="button" id="growth-mic-btn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-terracotta text-white text-xs font-semibold hover:opacity-90 transition">
+                  <span id="growth-mic-dot" class="w-2 h-2 rounded-full bg-white/80"></span>
+                  <span id="growth-mic-label">Talk to Record</span>
+                </button>
+              </div>
+            </div>
+            <p id="growth-speech-note" class="text-[11px] text-sage font-medium">
+              Low-pressure mode: Prompts stay in English until your final 10 days before Feb 17 so you never feel rushed!
+            </p>
+            <textarea id="growth-textarea" rows="4" placeholder="Tap 'Talk to Record' to speak your answer out loud, or type your honest thoughts here..." class="w-full bg-cream/40 border border-borderWarm rounded-2xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-sage"></textarea>
+            <button type="button" id="growth-save-btn" class="w-full py-3 rounded-full bg-charcoal text-cream text-xs uppercase tracking-widest font-semibold hover:bg-terracotta transition">
+              Save Growth Entry &bull; 저장하기 (Jeo-jang-ha-gi)
+            </button>
+          </div>
+
+          <!-- Saved Growth Entries -->
+          <div class="pt-4 border-t border-borderWarm/70">
+            <div class="flex items-center justify-between mb-3">
+              <p class="text-[11px] uppercase tracking-widest text-muted font-semibold">Past Reflections</p>
+              <span id="growth-count-label" class="text-xs text-sage font-semibold">0 Saved</span>
+            </div>
+            <div id="growth-entries-list" class="space-y-3 max-h-60 overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+
+        <!-- Daily Meditation & Yoga Reset Card -->
+        <div class="lg:col-span-5 bg-surface border border-borderWarm rounded-3xl p-6 sm:p-7 shadow-editorial space-y-5">
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sage/15 text-[11px] uppercase tracking-wider text-sage font-semibold">
+              Daily Calm &bull; 마음 챙김
+            </span>
+            <button type="button" id="next-zen-btn" class="text-xs text-muted hover:text-sage underline underline-offset-4 transition">
+              Shuffle reset
+            </button>
+          </div>
+
+          <div class="bg-cream/60 border border-borderWarm rounded-2xl p-5 space-y-2">
+            <p class="text-[11px] uppercase tracking-widest text-terracotta font-semibold">Today's Korean Stretch / Yoga &bull; 오늘의 스트레칭</p>
+            <h3 id="zen-pose-title" class="font-editorial text-xl font-medium text-charcoal">Danjeon Hip &amp; Lower-Back Release (아기 자세)</h3>
+            <p id="zen-pose-desc" class="text-xs sm:text-sm text-muted leading-relaxed">
+              Kneel on the floor, sit back on your heels, and reach your arms forward with your forehead resting down. In Korean stretching, focus on letting warmth sink into your lower back and hips.
+            </p>
+            <a id="zen-pose-link" href="https://www.youtube.com/results?search_query=childs+pose+korean+stretching+tutorial" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 mt-2 px-3.5 py-1.5 rounded-full bg-surface border border-borderWarm text-[11px] font-semibold text-terracotta hover:border-terracotta transition">
+              ▶ Watch Video Guide
+            </a>
+          </div>
+
+          <div class="bg-sage/10 border border-sage/30 rounded-2xl p-5 space-y-2">
+            <p class="text-[11px] uppercase tracking-widest text-sage font-semibold">Korean Breathing Reset &bull; 단전호흡 (Dan-jeon ho-heup)</p>
+            <h3 id="zen-med-title" class="font-editorial text-xl font-medium text-charcoal">Danjeon Belly Breathing</h3>
+            <p id="zen-med-desc" class="text-xs sm:text-sm text-muted leading-relaxed">
+              Rooted in traditional Korean Kuksundo practice: place both hands 2 inches below your belly button. Inhale slowly for 4 seconds filling your lower belly, then exhale gently for 6 seconds. Repeat 5 times.
+            </p>
+            <a id="zen-med-link" href="https://www.youtube.com/results?search_query=danjeon+breathing+korean+meditation+tutorial" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 mt-2 px-3.5 py-1.5 rounded-full bg-surface border border-sage/40 text-[11px] font-semibold text-sage hover:border-sage transition">
+              ▶ Watch Breathing Video
+            </a>
+          </div>
+
+          <div class="bg-sage/10 border border-sage/30 rounded-2xl p-5 space-y-2">
+            <p class="text-[11px] uppercase tracking-widest text-sage font-semibold">2-Minute Meditation &bull; 호흡 명상</p>
+            <h3 id="zen-med-title" class="font-editorial text-xl font-medium text-charcoal">4-7-8 Grounding Breath</h3>
+            <p id="zen-med-desc" class="text-xs sm:text-sm text-muted leading-relaxed">
+              Inhale through your nose for 4 seconds, hold gently for 7, and exhale slowly through your mouth for 8. Repeat 4 times before bed or after packing.
+            </p>
+          </div>
+
+          <div class="bg-cream/40 border border-borderWarm rounded-2xl p-4 text-xs text-muted leading-relaxed">
+            <strong class="text-charcoal">Daily Rhythm Tip:</strong> Pair this 2-minute reset right after taking your supplements so you naturally remember both without adding extra stress.
+          </div>
+
+          <!-- Daily Wellness & Supplement Habits Tracker -->
+          <div class="bg-cream/60 border border-borderWarm rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <p class="text-[11px] uppercase tracking-widest text-terracotta font-semibold">Daily Routine &bull; 오늘의 습관 (O-neul-ui seup-gwan)</p>
+                <p class="text-[11px] text-muted mt-0.5">Resets automatically each day</p>
+              </div>
+              <span id="habits-count" class="text-xs font-semibold text-sage">0 / 7</span>
+            </div>
+            <div id="daily-habits-list" class="space-y-2"></div>
+            <div class="flex justify-end pt-1">
+              <button type="button" id="habits-reset-btn" class="text-[11px] text-muted hover:text-terracotta underline underline-offset-4 transition">Reset today</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- Important Dates Calendar & Pre-Departure Timeline -->
+    <section id="calendar" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-sage font-medium mb-1">Key Milestones &bull; 주요 일정 (Ju-yo il-jeong)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Important Dates Calendar</h2>
+        <p class="text-xs text-muted mt-1">출국 카운트다운 달력 &bull; <span class="italic">Chul-guk ka-un-teu-da-un dal-lyeok</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+          Every major deadline from now until landing in Incheon—including your exact Delta check-in reminder 24 hours before takeoff.
+        </p>
+      </div>
+
+      <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial flex gap-4 items-start">
+          <div class="shrink-0 w-16 text-center rounded-xl bg-cream border border-borderWarm py-2">
+            <p class="text-[10px] uppercase tracking-widest text-terracotta font-semibold">Feb</p>
+            <p class="font-editorial text-2xl font-bold text-charcoal">03</p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-charcoal">Order Korean Won Cash (Optional)</p>
+            <p class="text-xs text-muted mt-1">Order ₩200,000–₩300,000 from your US bank 2 weeks early if you want Won in hand before landing.</p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial flex gap-4 items-start">
+          <div class="shrink-0 w-16 text-center rounded-xl bg-cream border border-borderWarm py-2">
+            <p class="text-[10px] uppercase tracking-widest text-terracotta font-semibold">Feb</p>
+            <p class="font-editorial text-2xl font-bold text-charcoal">10</p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-charcoal">Buy &amp; Install Korean eSIM</p>
+            <p class="text-xs text-muted mt-1">Install on home Wi-Fi 7 days early. Keep it turned off until you touch down at Incheon.</p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial flex gap-4 items-start">
+          <div class="shrink-0 w-16 text-center rounded-xl bg-cream border border-borderWarm py-2">
+            <p class="text-[10px] uppercase tracking-widest text-sage font-semibold">Feb</p>
+            <p class="font-editorial text-2xl font-bold text-charcoal">14</p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-charcoal">Submit Free e-Arrival Card</p>
+            <p class="text-xs text-muted mt-1">Complete online at <span class="text-terracotta">e-arrivalcard.go.kr</span> (opens 3 days before arrival).</p>
+          </div>
+        </div>
+
+        <div class="bg-surface border-2 border-terracotta rounded-2xl p-5 shadow-editorial flex gap-4 items-start">
+          <div class="shrink-0 w-16 text-center rounded-xl bg-terracotta text-white py-2">
+            <p class="text-[10px] uppercase tracking-widest font-semibold">Feb</p>
+            <p class="font-editorial text-2xl font-bold">16</p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-charcoal">Delta Check-In Opens (7:05 AM EST)</p>
+            <p class="text-xs text-muted mt-1">Check in exactly 24 hours before flight <strong class="text-charcoal">DL2909</strong>. Weigh both checked bags under 50 lbs!</p>
+          </div>
+        </div>
+
+        <div class="bg-surface border-2 border-sage rounded-2xl p-5 shadow-editorial flex gap-4 items-start">
+          <div class="shrink-0 w-16 text-center rounded-xl bg-sage text-white py-2">
+            <p class="text-[10px] uppercase tracking-widest font-semibold">Feb</p>
+            <p class="font-editorial text-2xl font-bold">17</p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-charcoal">Departure Day: CMH &rarr; ATL &rarr; ICN</p>
+            <p class="text-xs text-muted mt-1">Departs 7:05 AM EST (Seat 10A), 46m ATL layover, Seat 33J to Incheon Terminal 2.</p>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5 shadow-editorial flex gap-4 items-start">
+          <div class="shrink-0 w-16 text-center rounded-xl bg-cream border border-borderWarm py-2">
+            <p class="text-[10px] uppercase tracking-widest text-terracotta font-semibold">Feb</p>
+            <p class="font-editorial text-2xl font-bold text-charcoal">18</p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-charcoal">Arrive at Seoul-Incheon (3:30 PM KST)</p>
+            <p class="text-xs text-muted mt-1">Switch on Korean eSIM, grab T-money card (cash only), and begin your Gyeonggi-do chapter!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- Daily Korean Study Accountability Journal -->
+    <section id="study" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-sage font-medium mb-1">Daily Accountability &bull; 매일 한국어 공부 (Mae-il Han-guk-eo gong-bu)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Korean Study Journal Until Feb 17</h2>
+        <p class="text-xs text-muted mt-1">한국어 공부 일지 &bull; <span class="italic">Han-guk-eo gong-bu il-ji</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+          Practice a little every single day before your flight—log the <strong class="text-charcoal">date</strong>, what <strong class="text-charcoal">activity</strong> you completed, the <strong class="text-charcoal">website/app</strong> you used, and an optional <strong class="text-charcoal">photo or screenshot</strong> for proof!
+        </p>
+      </div>
+
+      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- New Journal Entry Form -->
+        <form id="study-form" class="lg:col-span-5 bg-surface border border-borderWarm rounded-3xl p-6 shadow-editorial space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream border border-borderWarm text-[11px] uppercase tracking-wider text-sage font-semibold">
+              Log Today's Study
+            </span>
+            <span id="study-streak-badge" class="text-xs font-semibold text-terracotta">0 Entries Logged</span>
+          </div>
+
+          <div>
+            <label for="study-date" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Date &bull; 날짜 (Nal-jja)</label>
+            <input type="date" id="study-date" required class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3.5 py-2 text-sm text-charcoal focus:outline-none focus:border-sage" />
+          </div>
+
+          <div>
+            <label for="study-activity" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Activity Completed &bull; 공부 내용 (Gong-bu nae-yong)</label>
+            <textarea id="study-activity" rows="3" required placeholder="e.g., Reviewed Hangul batchim rules, 20 mins TTMIK Level 1 Lesson 4, practiced classroom phrases..." class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3.5 py-2 text-sm text-charcoal focus:outline-none focus:border-sage"></textarea>
+          </div>
+
+          <div>
+            <label for="study-url" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Website / App Used &bull; 웹사이트 (Wep-sa-i-teu)</label>
+            <input type="text" id="study-url" placeholder="e.g., talktomeinkorean.com, Duolingo, LingoDeer, YouTube..." class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3.5 py-2 text-sm text-charcoal focus:outline-none focus:border-sage" />
+          </div>
+
+          <div>
+            <label for="study-photo" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Upload Screenshot / Photo &bull; 사진 인증 (Sa-jin in-jeung)</label>
+            <input type="file" id="study-photo" accept="image/*" class="w-full text-xs text-muted file:mr-3 file:py-1.5 file:px-3 file:rounded-full file:border file:border-borderWarm file:text-xs file:font-medium file:bg-cream file:text-charcoal hover:file:bg-borderWarm/60 cursor-pointer" />
+            <p class="text-[11px] text-muted mt-1">Optional proof photo (auto-compressed so it saves cleanly in your browser).</p>
+          </div>
+
+          <button type="submit" class="w-full py-3 rounded-full bg-charcoal text-cream text-xs uppercase tracking-widest font-semibold hover:bg-terracotta transition">
+            Save Study Entry &bull; 저장하기 (Jeo-jang-ha-gi)
+          </button>
+        </form>
+
+        <!-- Journal Feed -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="bg-surface border border-borderWarm rounded-3xl p-5 shadow-editorial flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p class="text-[11px] uppercase tracking-widest text-muted font-semibold">Target Goal: Every Day Until Feb 17, 2027</p>
+              <p id="study-countdown-text" class="font-editorial text-xl font-medium text-charcoal mt-0.5">48 Days Left to Practice &bull; 화이팅! (Hwa-i-ting!)</p>
+            </div>
+            <button type="button" id="study-clear-btn" class="text-xs text-muted hover:text-terracotta underline underline-offset-4">Clear all entries</button>
+          </div>
+
+          <div id="study-entries-list" class="space-y-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- Health: Weight Tracker & Pre-Departure Appointments -->
+    <section id="health" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium mb-1">Health &amp; Wellness &bull; 건강 관리 (Geon-gang gwan-ri)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Weight Tracker &amp; Appointments</h2>
+        <p class="text-xs text-muted mt-1">체중 관리 &amp; 병원 예약 &bull; <span class="italic">Che-jung gwan-ri &amp; byeong-won ye-yak</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+          Not crazy at all—having your wellness goals and pre-departure medical checkups right alongside your Korea plan makes it so much easier to stay on track. Everything saves automatically in your browser.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <!-- Weight Tracker Card -->
+        <div class="bg-surface border border-borderWarm rounded-3xl p-6 sm:p-8 shadow-editorial flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream border border-borderWarm text-[11px] uppercase tracking-wider text-sage font-semibold mb-4">
+              Weight Goal Tracker
+            </div>
+            <h3 class="font-editorial text-2xl font-medium text-charcoal mb-2">Before &amp; In Korea</h3>
+            <p class="text-xs text-muted mb-5">Enter your numbers in lbs to see live progress toward your goal.</p>
+
+            <!-- Start / Current / Goal Inputs -->
+            <div class="grid grid-cols-3 gap-3 mb-5">
+              <div class="bg-cream/60 border border-borderWarm rounded-2xl p-3">
+                <label for="wt-start" class="block text-[10px] uppercase tracking-widest text-muted mb-1">Start (lbs)</label>
+                <input type="number" step="0.1" min="0" id="wt-start" placeholder="0" class="w-full bg-surface border border-borderWarm rounded-xl px-2.5 py-1.5 text-sm font-semibold text-charcoal focus:outline-none focus:border-sage" />
+              </div>
+              <div class="bg-cream/60 border border-borderWarm rounded-2xl p-3">
+                <label for="wt-current" class="block text-[10px] uppercase tracking-widest text-muted mb-1">Current (lbs)</label>
+                <input type="number" step="0.1" min="0" id="wt-current" placeholder="0" class="w-full bg-surface border border-borderWarm rounded-xl px-2.5 py-1.5 text-sm font-semibold text-terracotta focus:outline-none focus:border-sage" />
+              </div>
+              <div class="bg-cream/60 border border-borderWarm rounded-2xl p-3">
+                <label for="wt-goal" class="block text-[10px] uppercase tracking-widest text-muted mb-1">Goal (lbs)</label>
+                <input type="number" step="0.1" min="0" id="wt-goal" placeholder="0" class="w-full bg-surface border border-borderWarm rounded-xl px-2.5 py-1.5 text-sm font-semibold text-sage focus:outline-none focus:border-sage" />
+              </div>
+            </div>
+
+            <!-- Live Progress Bar -->
+            <div class="mb-6">
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <span id="wt-summary" class="text-muted font-medium">Enter Start, Current &amp; Goal to track</span>
+                <span id="wt-pct" class="font-semibold text-charcoal">0%</span>
+              </div>
+              <div class="w-full h-3 bg-cream rounded-full overflow-hidden border border-borderWarm">
+                <div id="wt-bar" class="h-full bg-sage rounded-full transition-all duration-500 ease-out" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <!-- Quick Check-in Log -->
+            <div class="border-t border-borderWarm/70 pt-4">
+              <p class="text-[11px] uppercase tracking-widest text-muted font-semibold mb-2.5">Log a Check-In</p>
+              <div class="flex gap-2 mb-3">
+                <input type="number" step="0.1" min="0" id="wt-log-input" placeholder="Weight (lbs)" class="flex-1 bg-cream/40 border border-borderWarm rounded-xl px-3 py-2 text-sm text-charcoal focus:outline-none focus:border-sage" />
+                <button type="button" id="wt-log-btn" class="px-4 py-2 rounded-xl bg-sage text-white text-xs font-semibold hover:opacity-90 transition whitespace-nowrap">Add Entry</button>
+              </div>
+              <div id="wt-history" class="space-y-1.5 max-h-36 overflow-y-auto pr-1 text-xs"></div>
+            </div>
+          </div>
+          <div class="flex justify-end mt-4 pt-3 border-t border-borderWarm/60">
+            <button type="button" id="wt-reset" class="text-xs text-muted hover:text-terracotta underline underline-offset-4 transition">Reset tracker</button>
+          </div>
+
+          <!-- Personalized Nutrition Goals & Grocery Budget Helper -->
+          <div class="mt-6 pt-5 border-t border-borderWarm/80 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="text-[11px] uppercase tracking-widest text-terracotta font-semibold">Personalized Nutrition &bull; 식단 &amp; 목표 (Sik-dan &amp; mok-pyo)</p>
+                <h4 class="font-editorial text-xl font-medium text-charcoal mt-0.5">Calorie Deficit &amp; Protein Goals</h4>
+                <p id="nutrition-phase-sub" class="text-[11px] text-muted mt-0.5">Phase 1: 264 lbs &rarr; 200 lbs &bull; 5'1.5" &bull; Age 23 &bull; Female</p>
+              </div>
+              <div class="inline-flex p-1 rounded-full bg-cream border border-borderWarm text-[11px] font-semibold">
+                <button type="button" id="phase-1-btn" class="px-3 py-1 rounded-full bg-charcoal text-cream transition">Phase 1 (200 lbs)</button>
+                <button type="button" id="phase-2-btn" class="px-3 py-1 rounded-full text-muted hover:text-charcoal transition">Phase 2 (160–180)</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5 text-center">
+              <div class="bg-cream/60 border border-borderWarm rounded-2xl p-3">
+                <p class="text-[10px] uppercase tracking-widest text-muted">Daily Calories</p>
+                <p id="nutr-cal-val" class="font-editorial text-lg font-bold text-terracotta mt-0.5">1,750–1,950</p>
+                <p class="text-[10px] text-muted">kcal deficit</p>
+              </div>
+              <div class="bg-cream/60 border border-borderWarm rounded-2xl p-3">
+                <p class="text-[10px] uppercase tracking-widest text-muted">Protein Goal</p>
+                <p id="nutr-prot-val" class="font-editorial text-lg font-bold text-sage mt-0.5">95–115g</p>
+                <p class="text-[10px] text-muted">incl. 1 shake (~30g)</p>
+              </div>
+              <div class="bg-cream/60 border border-borderWarm rounded-2xl p-3">
+                <p class="text-[10px] uppercase tracking-widest text-muted">Sub-Goal</p>
+                <p id="nutr-goal-val" class="font-editorial text-lg font-bold text-charcoal mt-0.5">200 lbs</p>
+                <p class="text-[10px] text-muted">milestone target</p>
+              </div>
+            </div>
+
+            <div class="bg-cream/40 border border-borderWarm rounded-2xl p-3.5 text-xs text-muted leading-relaxed">
+              <strong class="text-charcoal">Sample Easy Day (~1,820 kcal &bull; ~128g protein):</strong><br/>
+              &bull; <strong>Morning:</strong> 1 Protein Shake (~160 kcal, 30g P) + OxyGreens, Lymphatic Drops &amp; Chlorophyll<br/>
+              &bull; <strong>Lunch:</strong> Rice bowl w/ chicken or salmon, kimchi, cucumber &amp; egg (~580 kcal, 42g P)<br/>
+              &bull; <strong>Snack:</strong> Greek yogurt or edamame + fruit (~220 kcal, 18g P)<br/>
+              &bull; <strong>Dinner:</strong> Tofu/beef <em>doenjang-jjigae</em> or stir-fry w/ veggies &amp; rice (~660 kcal, 38g P)
+            </div>
+
+            <!-- Interactive Grocery Budget Helper -->
+            <div class="bg-sage/10 border border-sage/30 rounded-2xl p-4 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <label for="grocery-budget-input" class="text-[11px] uppercase tracking-widest text-sage font-semibold">Grocery Budget Helper</label>
+                <div class="relative w-28">
+                  <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted">$</span>
+                  <input type="number" id="grocery-budget-input" min="10" step="5" value="60" class="w-full bg-surface border border-sage/40 rounded-xl pl-6 pr-2.5 py-1 text-sm font-semibold text-charcoal focus:outline-none focus:border-sage" />
+                </div>
+              </div>
+              <div id="grocery-plan-output" class="text-xs text-charcoal leading-relaxed space-y-1"></div>
+            </div>
+
+            <!-- Protein Powder Brand Tracker -->
+            <div class="bg-cream/60 border border-borderWarm rounded-2xl p-4 space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-[11px] uppercase tracking-widest text-terracotta font-semibold">Protein Powder Brand &bull; 단백질 파우더</p>
+                <span id="protein-brand-saved-badge" class="text-[10px] font-semibold text-sage"></span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <input type="text" id="protein-brand-name" placeholder="Brand (e.g., Fairlife, Premier, Orgain)" class="sm:col-span-2 bg-surface border border-borderWarm rounded-xl px-3 py-1.5 text-xs text-charcoal focus:outline-none focus:border-sage" />
+                <input type="text" id="protein-brand-macros" placeholder="e.g., 30g P / 150 kcal" class="bg-surface border border-borderWarm rounded-xl px-3 py-1.5 text-xs text-charcoal focus:outline-none focus:border-sage" />
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <select id="protein-brand-fit" class="bg-surface border border-borderWarm rounded-xl px-3 py-1.5 text-xs text-charcoal focus:outline-none focus:border-sage">
+                  <option value="works">Works great for me</option>
+                  <option value="okay">It's okay / neutral</option>
+                  <option value="skip">Don't rebuy</option>
+                </select>
+                <input type="text" id="protein-brand-note" placeholder="Taste / stomach / mixability note..." class="flex-1 min-w-[140px] bg-surface border border-borderWarm rounded-xl px-3 py-1.5 text-xs text-charcoal focus:outline-none focus:border-sage" />
+                <button type="button" id="protein-brand-save-btn" class="px-3.5 py-1.5 rounded-xl bg-charcoal text-cream text-xs font-semibold hover:bg-terracotta transition">Save</button>
+              </div>
+              <div id="protein-brand-history" class="space-y-1.5 pt-1 text-[11px]"></div>
+            </div>
+
+            <!-- Sleep Tracker & Rotating Morning Task -->
+            <div class="bg-charcoal text-cream rounded-2xl p-4 sm:p-5 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <p class="text-[11px] uppercase tracking-widest text-camel font-semibold">Sleep Tracker &bull; 수면 기록 (Su-myeon gi-rok)</p>
+                  <p id="sleep-status-text" class="text-xs text-cream/80 mt-0.5">Ready when you are &mdash; tap when heading to bed.</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="sleep-bed-btn" class="px-3.5 py-2 rounded-full bg-camel text-charcoal text-xs font-semibold hover:opacity-90 transition">🌙 Going to Bed</button>
+                  <button type="button" id="sleep-wake-btn" class="hidden px-3.5 py-2 rounded-full bg-sage text-white text-xs font-semibold hover:opacity-90 transition">☀️ I'm Awake</button>
+                </div>
+              </div>
+              <!-- Sleep Wind-Down Trick Suggestion -->
+              <div class="bg-white/10 border border-white/15 rounded-xl p-3 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="text-[10px] uppercase tracking-widest text-camel font-semibold">Wind-Down Trick &bull; 수면 꿀팁</p>
+                  <button type="button" id="sleep-trick-btn" class="text-[10px] text-cream/80 hover:text-white underline underline-offset-2 transition">Next trick &rarr;</button>
+                </div>
+                <p id="sleep-trick-title" class="text-xs font-semibold text-white">4-7-8 Breathing (American/Classic)</p>
+                <p id="sleep-trick-desc" class="text-[11px] text-cream/80 leading-relaxed">Inhale quietly through your nose for 4 seconds, hold for 7, and exhale slowly through your mouth for 8. Repeat 4 times to slow your heart rate.</p>
+              </div>
+              <div id="sleep-morning-task-card" class="hidden bg-white/10 border border-white/15 rounded-xl p-3 space-y-1.5">
+                <p class="text-[10px] uppercase tracking-widest text-camel font-semibold">Good Morning! Your Rotating Wake-Up Task</p>
+                <p id="sleep-morning-task-title" class="text-sm font-semibold text-white"></p>
+                <div class="flex items-center gap-2 pt-1">
+                  <a id="sleep-morning-task-link" href="#growth" class="inline-flex px-3 py-1 rounded-full bg-sage text-white text-[11px] font-semibold hover:opacity-90 transition">Start Task &rarr;</a>
+                  <button type="button" id="sleep-task-dismiss-btn" class="text-[11px] text-cream/70 hover:text-white underline underline-offset-2">Done / Dismiss</button>
+                </div>
+              </div>
+              <div id="sleep-history-list" class="space-y-1 text-[11px] text-cream/80 max-h-28 overflow-y-auto pr-1"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- 5. Interactive Savings & Out-of-Pocket Goal Tracker -->
+    <section id="savings" class="py-14 scroll-mt-20">
+      <div class="text-center mb-8">
+        <p class="text-xs uppercase tracking-[0.2em] text-sage font-medium mb-1">Goal Tracker &bull; 저축 목표 (Jeo-chuk mok-pyo)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Savings &amp; Out-of-Pocket Tracker</h2>
+        <p class="text-xs text-muted mt-1">출국 전 예산 트래커 &bull; <span class="italic">Chul-guk jeon ye-san teu-rae-keo</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+          Enter how much you've saved or already paid for each item below. Everything saves automatically in your browser.
+        </p>
+      </div>
+
+      <div class="bg-surface border border-borderWarm rounded-3xl p-6 sm:p-8 shadow-editorial max-w-4xl mx-auto">
+        <!-- Overall Summary Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div class="bg-cream/60 border border-borderWarm rounded-2xl p-4">
+            <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Total Saved / Paid</p>
+            <div class="flex items-center gap-1.5">
+              <span class="font-editorial text-2xl font-semibold text-sage">$</span>
+              <input
+                type="number"
+                min="0"
+                step="1"
+                id="savings-total-input"
+                placeholder="0"
+                class="w-full bg-surface border border-borderWarm rounded-xl px-3 py-1 font-editorial text-2xl font-semibold text-sage focus:outline-none focus:border-sage"
+              />
+            </div>
+            <p id="savings-breakdown-hint" class="text-[11px] text-muted mt-1">Type a lump sum here or enter per item below</p>
+          </div>
+          <div class="bg-cream/60 border border-borderWarm rounded-2xl p-4">
+            <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Highest Out-of-Pocket Goal</p>
+            <p id="savings-total-goal" class="font-editorial text-2xl font-semibold text-charcoal">$1,400</p>
+          </div>
+          <div class="bg-cream/60 border border-borderWarm rounded-2xl p-4">
+            <p class="text-[11px] uppercase tracking-widest text-muted mb-1">Remaining to Goal</p>
+            <p id="savings-total-remaining" class="font-editorial text-2xl font-semibold text-terracotta">$1,400</p>
+          </div>
+        </div>
+
+        <!-- Overall Progress Bar -->
+        <div class="mb-8">
+          <div class="flex items-center justify-between text-xs mb-2">
+            <span class="uppercase tracking-widest text-muted font-medium">Overall Funding Progress</span>
+            <span id="savings-percent" class="font-semibold text-charcoal">0%</span>
+          </div>
+          <div class="w-full h-3.5 bg-cream rounded-full overflow-hidden border border-borderWarm">
+            <div id="savings-progress-bar" class="h-full bg-sage rounded-full transition-all duration-500 ease-out" style="width: 0%;"></div>
+          </div>
+          <div class="flex justify-end mt-2">
+            <button type="button" id="reset-savings" class="text-xs text-muted hover:text-terracotta underline underline-offset-4 transition">Reset amounts</button>
+          </div>
+        </div>
+
+        <!-- Individual Expense Rows (rendered via JS) -->
+        <div id="savings-items" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- 6. Cash, eSIM & Arrival Fees Section -->
+    <section id="cash" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-camel font-medium mb-1">Money &amp; Connectivity &bull; 환전 &amp; 유심 (Hwan-jeon &amp; yu-sim)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Cash, eSIM &amp; Arrival Fees</h2>
+        <p class="text-xs text-muted mt-1">현금, eSIM &amp; 입국 수수료 &bull; <span class="italic">Hyeon-geum, eSIM &amp; ip-guk su-su-ryo</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3">How to get Korean Won smoothly and exactly how much cash to keep in your wallet on arrival.</p>
+      </div>
+
+      <!-- Comparison Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
+        <div class="bg-surface border border-borderWarm rounded-3xl p-6 shadow-editorial flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-cream border border-borderWarm text-[11px] uppercase tracking-wider text-charcoal font-semibold mb-3">Peace of Mind</span>
+            <h3 class="font-editorial text-xl font-medium text-charcoal mb-2">US Bank Order</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Order KRW through your bank app or branch (Chase, BofA, Huntington, etc.) <strong class="text-charcoal">1–2 weeks before Feb 17</strong>. You land with Won already in your wallet.
+            </p>
+          </div>
+          <p class="text-xs text-muted mt-4 pt-3 border-t border-borderWarm/60">Catch: Slightly higher markup in exchange rate.</p>
+        </div>
+
+        <div class="bg-surface border-2 border-sage rounded-3xl p-6 shadow-editorial flex flex-col justify-between relative">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-sage text-white text-[11px] uppercase tracking-wider font-semibold mb-3">Best Overall Rate</span>
+            <h3 class="font-editorial text-xl font-medium text-charcoal mb-2">Global ATM at Incheon</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Use your debit card at any <strong class="text-charcoal">"Global ATM"</strong> (KB, Hana, etc.) in the arrivals hall. <strong class="text-terracotta">Always choose to be charged in KRW</strong> (decline USD conversion).
+            </p>
+          </div>
+          <p class="text-xs text-sage font-medium mt-4 pt-3 border-t border-borderWarm/60">Local ATM fee: ~₩3,500–₩4,800 (~$2.60–$3.60).</p>
+        </div>
+
+        <div class="bg-surface border border-borderWarm rounded-3xl p-6 shadow-editorial flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-cream border border-borderWarm text-[11px] uppercase tracking-wider text-charcoal font-semibold mb-3">Backup Option</span>
+            <h3 class="font-editorial text-xl font-medium text-charcoal mb-2">Exchange USD Cash</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Bring crisp, undamaged <strong class="text-charcoal">$100 bills</strong> and exchange at an airport booth or city exchange counter in Seoul/Myeongdong.
+            </p>
+          </div>
+          <p class="text-xs text-muted mt-4 pt-3 border-t border-borderWarm/60">Spread: 2–4% at airport; 1–2% in city.</p>
+        </div>
+      </div>
+
+      <!-- Exact Cash Breakdown Table -->
+      <div class="bg-surface border border-borderWarm rounded-3xl shadow-editorial overflow-hidden">
+        <div class="px-6 py-5 border-b border-borderWarm bg-cream/50">
+          <h3 class="font-editorial text-xl font-medium text-charcoal">Exact Arrival Cash Breakdown</h3>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-borderWarm text-[11px] uppercase tracking-widest text-muted">
+                <th class="px-6 py-4 font-semibold">Expense</th>
+                <th class="px-6 py-4 font-semibold">Amount (KRW)</th>
+                <th class="px-6 py-4 font-semibold">Approx. USD</th>
+                <th class="px-6 py-4 font-semibold">Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-borderWarm/70 text-sm">
+              <tr class="hover:bg-cream/30 transition">
+                <td class="px-6 py-4 font-medium text-charcoal">T-money Card + Initial Load</td>
+                <td class="px-6 py-4 text-charcoal font-medium">₩30,000–₩50,000</td>
+                <td class="px-6 py-4 text-muted">~$23–$38</td>
+                <td class="px-6 py-4 text-terracotta font-medium">Cash only (foreign cards won't work)</td>
+              </tr>
+              <tr class="hover:bg-cream/30 transition">
+                <td class="px-6 py-4 font-medium text-charcoal">Residence Card (RC, formerly ARC)</td>
+                <td class="px-6 py-4 text-charcoal font-medium">₩35,000 <span class="text-muted font-normal">(~₩39,000 mailed)</span></td>
+                <td class="px-6 py-4 text-muted">~$26 <span class="font-normal">(~$29 mailed)</span></td>
+                <td class="px-6 py-4 text-terracotta font-medium">Cash only in person</td>
+              </tr>
+              <tr class="hover:bg-cream/30 transition">
+                <td class="px-6 py-4 font-medium text-charcoal">EPIK Medical Health Check</td>
+                <td class="px-6 py-4 text-charcoal font-medium">~₩60,000–₩80,000</td>
+                <td class="px-6 py-4 text-muted">~$45–$60</td>
+                <td class="px-6 py-4 text-muted">Cash preferred at many clinics</td>
+              </tr>
+              <tr class="bg-cream/60 font-semibold">
+                <td class="px-6 py-4 text-charcoal">Total Recommended Cash on Arrival</td>
+                <td class="px-6 py-4 text-terracotta">~₩267,000–₩400,000</td>
+                <td class="px-6 py-4 text-charcoal">$200–$300 USD</td>
+                <td class="px-6 py-4 text-sage font-medium text-xs uppercase tracking-wider">Covers all fees + buffer</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- 6. Month 1 Payout & Budget Breakdown -->
+    <section id="budget" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-sage font-medium mb-1">Gyeonggi-do &bull; Level 2 &bull; 첫 달 급여 (Cheot dal geup-yeo)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">Month 1 Payout &amp; Budget Breakdown</h2>
+        <p class="text-xs text-muted mt-1">첫 월급 &amp; 지원금 계산기 &bull; <span class="italic">Cheot wol-geup &amp; ji-won-geum gye-san-gi</span></p>
+        <p class="text-muted text-sm sm:text-base mt-3">Toggle below to see how IRS Form 8802 changes your take-home pay.</p>
+      </div>
+
+      <div class="bg-surface border border-borderWarm rounded-3xl shadow-editorial overflow-hidden max-w-4xl mx-auto">
+        <!-- Interactive Toggle Bar -->
+        <div class="px-6 py-5 bg-cream/60 border-b border-borderWarm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-muted font-medium">Tax Calculation Mode</p>
+            <p id="tax-mode-label" class="font-editorial text-lg font-medium text-charcoal">Standard Deductions</p>
+          </div>
+          <div class="inline-flex p-1 rounded-full bg-surface border border-borderWarm self-start sm:self-auto">
+            <button type="button" id="btn-standard" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-charcoal text-cream transition">
+              Standard Deductions
+            </button>
+            <button type="button" id="btn-8802" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal transition">
+              With Form 8802
+            </button>
+          </div>
+        </div>
+
+        <!-- Payout Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-borderWarm text-[11px] uppercase tracking-widest text-muted">
+                <th class="px-6 py-4 font-semibold">Line Item</th>
+                <th class="px-6 py-4 font-semibold text-right">Amount (KRW)</th>
+                <th class="px-6 py-4 font-semibold text-right">Approx. USD</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-borderWarm/70 text-sm">
+              <tr>
+                <td class="px-6 py-3.5 text-charcoal font-medium">Entrance Allowance (Flight) <span class="block text-xs text-muted font-normal">Loan if leaving before 6 months</span></td>
+                <td class="px-6 py-3.5 text-right text-charcoal">₩1,800,000</td>
+                <td class="px-6 py-3.5 text-right text-muted">~$1,350</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-3.5 text-charcoal font-medium">Settlement Allowance <span class="block text-xs text-muted font-normal">One-time apartment setup</span></td>
+                <td class="px-6 py-3.5 text-right text-charcoal">₩300,000</td>
+                <td class="px-6 py-3.5 text-right text-muted">~$225</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-3.5 text-charcoal font-medium">Month 1 Base Salary</td>
+                <td class="px-6 py-3.5 text-right text-charcoal">₩2,200,000</td>
+                <td class="px-6 py-3.5 text-right text-muted">~$1,650</td>
+              </tr>
+              <tr class="bg-cream/50 font-semibold">
+                <td class="px-6 py-3.5 text-charcoal">Total Gross Month 1 Payout</td>
+                <td class="px-6 py-3.5 text-right text-charcoal">₩4,300,000</td>
+                <td class="px-6 py-3.5 text-right text-charcoal">~$3,225</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-3 text-muted">National Pension (4.75% of base)</td>
+                <td class="px-6 py-3 text-right text-terracotta">-₩104,500</td>
+                <td class="px-6 py-3 text-right text-muted">-$78</td>
+              </tr>
+              <tr>
+                <td class="px-6 py-3 text-muted">National Health Insurance (~2.95% of base)</td>
+                <td class="px-6 py-3 text-right text-terracotta">-₩64,800</td>
+                <td class="px-6 py-3 text-right text-muted">-$49</td>
+              </tr>
+              <tr id="tax-row">
+                <td class="px-6 py-3 text-muted">Korean Income Tax <span id="tax-subtext" class="text-xs">(~2–3% of base)</span></td>
+                <td id="tax-krw" class="px-6 py-3 text-right text-terracotta">-₩44,000 to -₩66,000</td>
+                <td id="tax-usd" class="px-6 py-3 text-right text-muted">-$33 to -$50</td>
+              </tr>
+              <tr class="bg-sage/10 border-t-2 border-sage">
+                <td class="px-6 py-5 font-editorial text-lg font-semibold text-charcoal">Estimated Net Take-Home</td>
+                <td id="net-krw" class="px-6 py-5 text-right font-editorial text-xl font-bold text-sage">~₩4,065,000–₩4,087,000</td>
+                <td id="net-usd" class="px-6 py-5 text-right font-semibold text-charcoal">~$3,050–$3,065</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="px-6 py-4 bg-cream/40 border-t border-borderWarm text-xs text-muted flex flex-wrap justify-between gap-2">
+          <span>*Based on approx. exchange rate of ₩1,333 = $1 USD.</span>
+          <span>Allowances (₩2.1M) are not taxed.</span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-borderWarm my-6" />
+
+    <!-- YouTube Content Tracker (@Gabbyunfiltered) -->
+    <section id="youtube" class="py-14 scroll-mt-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-terracotta font-medium mb-1">Creator Hub &bull; 유튜브 일정 (Yu-tyu-beu il-jeong)</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-charcoal">YouTube Video Tracker</h2>
+        <p class="text-xs text-muted mt-1">@Gabbyunfiltered &bull; Goal: <strong class="text-charcoal">1 Video / Week</strong> (Pre-Korea &amp; In-Korea)</p>
+      </div>
+
+      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Add / Edit Video Form -->
+        <form id="yt-form" class="lg:col-span-5 bg-surface border border-borderWarm rounded-3xl p-6 shadow-editorial space-y-4">
+          <div class="flex items-center justify-between">
+            <span id="yt-form-mode" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream border border-borderWarm text-[11px] uppercase tracking-wider text-terracotta font-semibold">
+              Add Video Idea
+            </span>
+            <button type="button" id="yt-cancel-edit" class="hidden text-xs text-muted hover:text-terracotta underline underline-offset-4">Cancel edit</button>
+          </div>
+
+          <input type="hidden" id="yt-edit-id" value="" />
+
+          <div>
+            <label for="yt-title" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Video Title</label>
+            <input type="text" id="yt-title" required placeholder="e.g., Get to Know Me: Moving to Korea at 23" class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3.5 py-2 text-sm text-charcoal focus:outline-none focus:border-sage" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="yt-era" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Era</label>
+              <select id="yt-era" class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3 py-2 text-sm text-charcoal focus:outline-none focus:border-sage">
+                <option value="Pre-Korea">Pre-Korea</option>
+                <option value="In-Korea">In-Korea</option>
+              </select>
+            </div>
+            <div>
+              <label for="yt-status" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Status</label>
+              <select id="yt-status" class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3 py-2 text-sm text-charcoal focus:outline-none focus:border-sage">
+                <option value="Idea">Idea</option>
+                <option value="Filming">Filming</option>
+                <option value="Editing">Editing</option>
+                <option value="Scheduled">Scheduled</option>
+                <option value="Posted">Posted</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="yt-date" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Target Post Date</label>
+            <input type="date" id="yt-date" class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3.5 py-2 text-sm text-charcoal focus:outline-none focus:border-sage" />
+          </div>
+
+          <div>
+            <label for="yt-notes" class="block text-[11px] uppercase tracking-widest text-muted font-semibold mb-1">Outline / Editing Notes</label>
+            <textarea id="yt-notes" rows="3" placeholder="Hooks, B-roll shots, thumbnail idea, reminder..." class="w-full bg-cream/40 border border-borderWarm rounded-xl px-3.5 py-2 text-sm text-charcoal focus:outline-none focus:border-sage"></textarea>
+          </div>
+
+          <button type="submit" id="yt-submit-btn" class="w-full py-3 rounded-full bg-charcoal text-cream text-xs uppercase tracking-widest font-semibold hover:bg-terracotta transition">
+            Save Video Plan
+          </button>
+        </form>
+
+        <!-- Video Pipeline List -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="bg-surface border border-borderWarm rounded-3xl p-4 sm:p-5 shadow-editorial flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-2" id="yt-filter-tabs">
+              <button type="button" data-yt-filter="All" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-charcoal text-cream transition">All</button>
+              <button type="button" data-yt-filter="Pre-Korea" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-cream text-muted border border-borderWarm hover:text-charcoal transition">Pre-Korea</button>
+              <button type="button" data-yt-filter="In-Korea" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-cream text-muted border border-borderWarm hover:text-charcoal transition">In-Korea</button>
+            </div>
+            <span id="yt-count-badge" class="text-xs font-semibold text-sage">0 Videos</span>
+          </div>
+
+          <div id="yt-videos-list" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-borderWarm py-10 text-center text-xs text-muted">
+    <p class="font-editorial text-base text-charcoal mb-1">Safe travels to Gyeonggi-do, Gabby! &#10024;</p>
+    <p>EPIK Spring 2027 Lookbook &amp; Master Move Guide &bull; @Gabbyunfiltered</p>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // 1. FAQ Accordion Logic
+    document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.accordion-item');
+        const content = item.querySelector('.accordion-content');
+        const isOpen = item.classList.contains('open');
+
+        // Close all other items for a clean editorial feel
+        document.querySelectorAll('.accordion-item').forEach(other => {
+          other.classList.remove('open');
+          other.querySelector('.accordion-content').style.maxHeight = null;
+        });
+
+        if (!isOpen) {
+          item.classList.add('open');
+          content.style.maxHeight = content.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // 2. Interactive Master Checklist with localStorage Persistence (safe guards if section isn't present)
+    const STORAGE_KEY = 'gabby_korea_epik_2027_checklist_v1';
+
+    const DEFAULT_ITEMS = [
+      { id: 'd1', category: 'Already Done', label: 'Flight (Feb 17) & E-2 Visa', sub: 'Booked & approved ($0 left)', checked: true },
+      { id: 'd2', category: 'Already Done', label: '2 free checked bags + carry-on + personal item', sub: 'Included with ticket', checked: true },
+      { id: 'd3', category: 'Already Done', label: '4-piece hardshell luggage set', sub: 'Already owned', checked: true },
+      { id: 'd4', category: 'Already Done', label: 'Core K-Beauty skincare routine', sub: 'Restock in Korea for less', checked: true },
+      { id: 'd5', category: 'Already Done', label: 'iPhone 16 Pro Max & Energizer MagSafe charger', sub: 'Already owned', checked: true },
+      { id: 'd6', category: 'Already Done', label: 'Ugg Talisman & Doc Martens', sub: 'Already owned', checked: true },
+      { id: 'w1', category: 'Wardrobe & Basics', label: '3–4 sets Heattech / long johns', sub: 'Essential for Feb/Mar Gyeonggi-do cold', checked: false },
+      { id: 'w2', category: 'Wardrobe & Basics', label: '4–5 long-sleeve neutral tops', sub: 'Layering basics (black, white, neutrals)', checked: false },
+      { id: 'w3', category: 'Wardrobe & Basics', label: '4–5 short-sleeve tees / tanks', sub: 'For heated classrooms & spring layering', checked: false },
+      { id: 'w4', category: 'Wardrobe & Basics', label: 'Modest business-casual outfits (XL–2X)', sub: 'Limited local sizing in Korean stores', checked: false },
+      { id: 'w5', category: 'Wardrobe & Basics', label: 'Undergarments, socks & pajamas', sub: '1.5–2 weeks worth between laundry', checked: false },
+      { id: 'w6', category: 'Wardrobe & Basics', label: 'Indoor school shoes (8.5W / 9)', sub: 'Clean slip-ons (sil-nae-hwa)', checked: false },
+      { id: 'w7', category: 'Wardrobe & Basics', label: 'Winter parka, gloves & hat', sub: 'Wear heavy coat on the plane!', checked: false },
+      { id: 't1', category: 'Toiletries & Health', label: '3–4 sticks US deodorant', sub: '~$20–$25 (hard to find US formulas locally)', checked: false },
+      { id: 't2', category: 'Toiletries & Health', label: 'Basic US OTC meds & prescriptions', sub: '~$25–$40 (cold, ibuprofen, allergy)', checked: false },
+      { id: 't3', category: 'Toiletries & Health', label: 'Textured hair care, makeup & toothpaste', sub: 'Favorites & exact shade matches', checked: false },
+      { id: 'v1', category: 'Tech & Vlog Kit', label: 'Type C & F power adapters (220V)', sub: 'Standard Korean wall outlets', checked: false },
+      { id: 'v2', category: 'Tech & Vlog Kit', label: 'DJI Mic Mini (2 TX + 1 RX + case)', sub: '@Gabbyunfiltered audio kit', checked: false },
+      { id: 'v3', category: 'Tech & Vlog Kit', label: '1TB–2TB USB-C external SSD', sub: 'Offload 4K vlog footage on the go', checked: false },
+      { id: 'v4', category: 'Tech & Vlog Kit', label: 'MagSafe tripod/selfie stick & OctoBuddy', sub: 'Hands-free filming setup', checked: false },
+      { id: 'v5', category: 'Tech & Vlog Kit', label: 'Packing cubes & vacuum bags', sub: 'Compress winter layers neatly', checked: false },
+      { id: 'p1', category: 'Before You Fly & eSIM', label: 'Buy & install Korean eSIM', sub: '~$25–$40 on Wi-Fi 3–7 days early', checked: false },
+      { id: 'p2', category: 'Before You Fly & eSIM', label: '1–2 color passport photos (3.5 × 4.5 cm)', sub: 'White background for RC & medical check', checked: false },
+      { id: 'p3', category: 'Before You Fly & eSIM', label: 'Free e-Arrival Card (e-arrivalcard.go.kr)', sub: 'Submit within 3 days before departure', checked: false },
+      { id: 'p4', category: 'Before You Fly & eSIM', label: 'Optional IRS Form 8802', sub: '$105 fee for 2-year tax exemption', checked: false },
+      { id: 'p5', category: 'Before You Fly & eSIM', label: 'Download Naver Map, KakaoMap, Kakao T & Papago', sub: 'Verify SMS before leaving US', checked: false },
+      { id: 'c1', category: 'Cash & Arrival Fees', label: 'Bring $200–$300 USD cash (or pull ₩150k–₩200k)', sub: 'For arrival fees & convenience stores', checked: false },
+      { id: 'c2', category: 'Cash & Arrival Fees', label: 'T-money card + load (₩30k–₩50k)', sub: 'Cash only', checked: false },
+      { id: 'c3', category: 'Cash & Arrival Fees', label: 'EPIK Medical Check (~₩60k–₩80k)', sub: 'Required E-2 screening', checked: false },
+      { id: 'c4', category: 'Cash & Arrival Fees', label: 'Residence Card (₩35k cash / ~₩39k mailed)', sub: 'Apply in person after landing', checked: false },
+      { id: 'b1', category: 'First-Month Buffer', label: 'Apartment basics (₩200k–₩400k)', sub: 'Bedding, towels, Daiso/Emart/Coupang', checked: false },
+      { id: 'b2', category: 'First-Month Buffer', label: 'Food & groceries (₩400k–₩600k)', sub: 'First 3–4 weeks before payday', checked: false },
+      { id: 'b3', category: 'First-Month Buffer', label: 'Social / winter buffer (₩300k–₩500k)', sub: 'Cafes, outings & emergencies', checked: false }
+    ];
+
+    const CATEGORIES = [
+      'All',
+      'Already Done',
+      'Wardrobe & Basics',
+      'Toiletries & Health',
+      'Tech & Vlog Kit',
+      'Before You Fly & eSIM',
+      'Cash & Arrival Fees',
+      'First-Month Buffer'
+    ];
+
+    let activeCategory = 'All';
+    let itemsState = loadState();
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          return DEFAULT_ITEMS.map(item => ({
+            ...item,
+            checked: typeof parsed[item.id] === 'boolean' ? parsed[item.id] : item.checked
+          }));
+        }
+      } catch (e) {
+        console.warn('localStorage unavailable', e);
+      }
+      return DEFAULT_ITEMS.map(item => ({ ...item }));
+    }
+
+    function saveState() {
+      try {
+        const map = {};
+        itemsState.forEach(item => { map[item.id] = item.checked; });
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+      } catch (e) {
+        console.warn('localStorage save failed', e);
+      }
+    }
+
+    function renderFilterTabs() {
+      const container = document.getElementById('filter-tabs');
+      if (!container) return;
+      container.innerHTML = '';
+      CATEGORIES.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isActive = cat === activeCategory;
+        btn.className = `px-3.5 py-1.5 rounded-full text-xs font-medium transition whitespace-nowrap ${
+          isActive
+            ? 'bg-charcoal text-cream shadow-sm'
+            : 'bg-cream text-muted hover:text-charcoal border border-borderWarm'
+        }`;
+        btn.textContent = cat;
+        btn.addEventListener('click', () => {
+          activeCategory = cat;
+          renderFilterTabs();
+          renderChecklist();
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function updateProgress() {
+      const pctEl = document.getElementById('progress-percent');
+      const countEl = document.getElementById('progress-count');
+      const barEl = document.getElementById('progress-bar');
+      if (!pctEl || !countEl || !barEl) return;
+      const total = itemsState.length;
+      const done = itemsState.filter(i => i.checked).length;
+      const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+      pctEl.textContent = `${pct}%`;
+      countEl.textContent = `${done} of ${total}`;
+      barEl.style.width = `${pct}%`;
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById('checklist-items');
+      if (!container) return;
+      container.innerHTML = '';
+      const filtered = activeCategory === 'All'
+        ? itemsState
+        : itemsState.filter(i => i.category === activeCategory);
+
+      filtered.forEach(item => {
+        const label = document.createElement('label');
+        label.className = `flex items-start gap-3.5 p-4 rounded-2xl border cursor-pointer transition ${
+          item.checked
+            ? 'bg-cream/60 border-sage/40'
+            : 'bg-surface border-borderWarm hover:border-camel'
+        }`;
+
+        const checkbox = document.createElement('input');
+        checkbox.type = 'checkbox';
+        checkbox.checked = item.checked;
+        checkbox.className = 'custom-checkbox appearance-none mt-0.5 w-5 h-5 rounded-md border border-muted/50 bg-surface shrink-0 cursor-pointer transition';
+        checkbox.addEventListener('change', () => {
+          item.checked = checkbox.checked;
+          saveState();
+          updateProgress();
+          renderChecklist();
+        });
+
+        const textWrap = document.createElement('div');
+        textWrap.className = 'flex-1 min-w-0';
+
+        const title = document.createElement('p');
+        title.className = `text-sm font-medium leading-snug ${
+          item.checked ? 'line-through text-muted' : 'text-charcoal'
+        }`;
+        title.textContent = item.label;
+
+        const sub = document.createElement('p');
+        sub.className = 'text-xs text-muted mt-0.5';
+        sub.textContent = `${item.sub} • ${item.category}`;
+
+        textWrap.appendChild(title);
+        textWrap.appendChild(sub);
+        label.appendChild(checkbox);
+        label.appendChild(textWrap);
+        container.appendChild(label);
+      });
+    }
+
+    const resetChecklistBtn = document.getElementById('reset-checklist');
+    if (resetChecklistBtn) {
+      resetChecklistBtn.addEventListener('click', () => {
+        itemsState = DEFAULT_ITEMS.map(item => ({ ...item }));
+        saveState();
+        updateProgress();
+        renderChecklist();
+      });
+    }
+
+    renderFilterTabs();
+    updateProgress();
+    renderChecklist();
+
+    // 3. Budget Calculator Toggle (Standard vs Form 8802)
+    const btnStandard = document.getElementById('btn-standard');
+    const btn8802 = document.getElementById('btn-8802');
+    const taxModeLabel = document.getElementById('tax-mode-label');
+    const taxSubtext = document.getElementById('tax-subtext');
+    const taxKrw = document.getElementById('tax-krw');
+    const taxUsd = document.getElementById('tax-usd');
+    const netKrw = document.getElementById('net-krw');
+    const netUsd = document.getElementById('net-usd');
+
+    function setTaxMode(isExempt) {
+      if (!btnStandard || !btn8802) return;
+      if (isExempt) {
+        btn8802.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-sage text-white transition';
+        btnStandard.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal transition';
+        taxModeLabel.textContent = 'With IRS Form 8802 Tax Exemption';
+        taxSubtext.textContent = '(Waived for 2 years)';
+        taxKrw.textContent = '₩0';
+        taxKrw.className = 'px-6 py-3 text-right text-sage font-medium';
+        taxUsd.textContent = '$0';
+        netKrw.textContent = '~₩4,130,700';
+        netUsd.textContent = '~$3,099';
+      } else {
+        btnStandard.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-charcoal text-cream transition';
+        btn8802.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-charcoal transition';
+        taxModeLabel.textContent = 'Standard Deductions';
+        taxSubtext.textContent = '(~2–3% of base)';
+        taxKrw.textContent = '-₩44,000 to -₩66,000';
+        taxKrw.className = 'px-6 py-3 text-right text-terracotta';
+        taxUsd.textContent = '-$33 to -$50';
+        netKrw.textContent = '~₩4,065,000–₩4,087,000';
+        netUsd.textContent = '~$3,050–$3,065';
+      }
+    }
+
+    if (btnStandard && btn8802) {
+      btnStandard.addEventListener('click', () => setTaxMode(false));
+      btn8802.addEventListener('click', () => setTaxMode(true));
+    }
+
+    // 4. Interactive Savings & Out-of-Pocket Goal Tracker
+    const SAVINGS_STORAGE_KEY = 'gabby_korea_epik_2027_savings_v2';
+
+    // Goals sum to $1,400 (the top of the recommended ~$1,100–$1,400 USD target)
+    const DEFAULT_SAVINGS_ITEMS = [
+      { id: 's_deodorant', label: 'Deodorant & Basic Meds', note: '3–4 sticks US deodorant + OTC meds', goal: 65, saved: 0 },
+      { id: 's_esim', label: 'Korean eSIM (30-Day)', note: 'Buy & install 3–7 days before Feb 17', goal: 40, saved: 0 },
+      { id: 's_8802', label: 'IRS Form 8802 (Optional)', note: '2-year US-Korea tax exemption fee', goal: 105, saved: 0 },
+      { id: 's_tmoney', label: 'T-money Card + Initial Load', note: 'Cash only (~₩30k–₩50k)', goal: 38, saved: 0 },
+      { id: 's_medical', label: 'EPIK Medical Health Check', note: 'Required E-2 screening (~₩60k–₩80k)', goal: 60, saved: 0 },
+      { id: 's_rc', label: 'Residence Card (RC / ARC)', note: 'Cash only in person (~₩39k mailed)', goal: 29, saved: 0 },
+      { id: 's_apt', label: 'Apartment Basics', note: 'Daiso / Emart / Coupang (~₩200k–₩400k)', goal: 300, saved: 0 },
+      { id: 's_food', label: 'Food & Groceries (First 3–4 Weeks)', note: 'Before Paycheck #1 (~₩400k–₩600k)', goal: 450, saved: 0 },
+      { id: 's_buffer', label: 'Social / Emergency / Winter Buffer', note: 'Cafes, outings & unexpected costs', goal: 313, saved: 0 }
+    ];
+
+    let manualTotalOverride = null;
+    let savingsState = loadSavingsState();
+
+    function loadSavingsState() {
+      try {
+        const raw = localStorage.getItem(SAVINGS_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (typeof parsed.manualTotal === 'number') {
+            manualTotalOverride = parsed.manualTotal;
+          }
+          const items = parsed.items || {};
+          return DEFAULT_SAVINGS_ITEMS.map(item => ({
+            ...item,
+            saved: typeof items[item.id] === 'number' ? items[item.id] : 0
+          }));
+        }
+      } catch (e) {
+        console.warn('Savings localStorage unavailable', e);
+      }
+      return DEFAULT_SAVINGS_ITEMS.map(item => ({ ...item }));
+    }
+
+    function saveSavingsState() {
+      try {
+        const itemsMap = {};
+        savingsState.forEach(item => { itemsMap[item.id] = item.saved; });
+        localStorage.setItem(SAVINGS_STORAGE_KEY, JSON.stringify({
+          manualTotal: manualTotalOverride,
+          items: itemsMap
+        }));
+      } catch (e) {
+        console.warn('Savings localStorage save failed', e);
+      }
+    }
+
+    function formatUSD(amount) {
+      return '$' + Number(amount).toLocaleString('en-US', { maximumFractionDigits: 2 });
+    }
+
+    function updateSavingsSummary(skipTotalInputSync = false) {
+      const totalGoal = savingsState.reduce((sum, i) => sum + i.goal, 0);
+      const itemizedSum = savingsState.reduce((sum, i) => sum + (Number(i.saved) || 0), 0);
+      const effectiveSaved = manualTotalOverride !== null ? manualTotalOverride : itemizedSum;
+      const remaining = Math.max(0, totalGoal - effectiveSaved);
+      const pct = totalGoal === 0 ? 0 : Math.min(100, Math.round((effectiveSaved / totalGoal) * 100));
+
+      const totalInput = document.getElementById('savings-total-input');
+      if (totalInput && !skipTotalInputSync) {
+        totalInput.value = effectiveSaved === 0 ? '' : effectiveSaved;
+      }
+
+      const hintEl = document.getElementById('savings-breakdown-hint');
+      if (hintEl) {
+        if (manualTotalOverride !== null) {
+          hintEl.textContent = `Using your lump-sum total (items below sum to ${formatUSD(itemizedSum)})`;
+        } else {
+          hintEl.textContent = 'Type a lump sum here or enter per item below';
+        }
+      }
+
+      document.getElementById('savings-total-goal').textContent = formatUSD(totalGoal);
+      document.getElementById('savings-total-remaining').textContent = formatUSD(remaining);
+      document.getElementById('savings-percent').textContent = `${pct}%`;
+      document.getElementById('savings-progress-bar').style.width = `${pct}%`;
+    }
+
+    function renderSavingsItems() {
+      const container = document.getElementById('savings-items');
+      if (!container) return;
+      container.innerHTML = '';
+
+      savingsState.forEach(item => {
+        const pct = item.goal === 0 ? 0 : Math.min(100, Math.round(((Number(item.saved) || 0) / item.goal) * 100));
+        const isDone = (Number(item.saved) || 0) >= item.goal;
+
+        const row = document.createElement('div');
+        row.className = 'p-4 rounded-2xl border border-borderWarm bg-cream/30 hover:border-camel transition';
+
+        row.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2.5">
+            <div>
+              <p class="text-sm font-semibold text-charcoal">${item.label}</p>
+              <p class="text-xs text-muted">${item.note}</p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <div class="relative">
+                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-muted">$</span>
+                <input
+                  type="number"
+                  min="0"
+                  step="1"
+                  value="${item.saved === 0 ? '' : item.saved}"
+                  placeholder="0"
+                  data-id="${item.id}"
+                  class="savings-input w-24 pl-6 pr-2.5 py-1.5 rounded-xl bg-surface border border-borderWarm text-sm font-medium text-charcoal focus:outline-none focus:border-sage"
+                />
+              </div>
+              <span class="text-xs text-muted whitespace-nowrap">of <strong class="text-charcoal">${formatUSD(item.goal)}</strong></span>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="flex-1 h-2 bg-cream rounded-full overflow-hidden border border-borderWarm">
+              <div class="savings-row-bar h-full ${isDone ? 'bg-sage' : 'bg-terracotta'} rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+            </div>
+            <span class="savings-row-pct text-[11px] font-semibold ${isDone ? 'text-sage' : 'text-muted'} w-10 text-right">${pct}%</span>
+          </div>
+        `;
+
+        const input = row.querySelector('.savings-input');
+        input.addEventListener('input', () => {
+          const val = Math.max(0, parseFloat(input.value) || 0);
+          item.saved = val;
+          manualTotalOverride = null; // switch back to live itemized total when editing rows
+          saveSavingsState();
+          updateSavingsSummary();
+
+          const newPct = item.goal === 0 ? 0 : Math.min(100, Math.round((val / item.goal) * 100));
+          const doneNow = val >= item.goal;
+          const bar = row.querySelector('.savings-row-bar');
+          const pctLabel = row.querySelector('.savings-row-pct');
+          bar.style.width = `${newPct}%`;
+          bar.className = `savings-row-bar h-full ${doneNow ? 'bg-sage' : 'bg-terracotta'} rounded-full transition-all duration-300`;
+          pctLabel.textContent = `${newPct}%`;
+          pctLabel.className = `savings-row-pct text-[11px] font-semibold ${doneNow ? 'text-sage' : 'text-muted'} w-10 text-right`;
+        });
+
+        container.appendChild(row);
+      });
+    }
+
+    const totalInputEl = document.getElementById('savings-total-input');
+    if (totalInputEl) {
+      totalInputEl.addEventListener('input', () => {
+        if (totalInputEl.value === '') {
+          manualTotalOverride = null;
+        } else {
+          manualTotalOverride = Math.max(0, parseFloat(totalInputEl.value) || 0);
+        }
+        saveSavingsState();
+        updateSavingsSummary(true);
+      });
+    }
+
+    const resetSavingsBtn = document.getElementById('reset-savings');
+    if (resetSavingsBtn) {
+      resetSavingsBtn.addEventListener('click', () => {
+        manualTotalOverride = null;
+        savingsState = DEFAULT_SAVINGS_ITEMS.map(item => ({ ...item, saved: 0 }));
+        saveSavingsState();
+        updateSavingsSummary();
+        renderSavingsItems();
+      });
+    }
+
+    updateSavingsSummary();
+    renderSavingsItems();
+
+    // 5. Weight Tracker & Pre-Departure Appointments (localStorage)
+    const WEIGHT_KEY = 'gabby_korea_epik_2027_weight_v1';
+    const APPT_KEY = 'gabby_korea_epik_2027_appts_v1';
+
+    let weightState = { start: '', current: '', goal: '', logs: [] };
+    try {
+      const savedWt = localStorage.getItem(WEIGHT_KEY);
+      if (savedWt) weightState = { ...weightState, ...JSON.parse(savedWt) };
+    } catch (e) {}
+
+    const wtStart = document.getElementById('wt-start');
+    const wtCurrent = document.getElementById('wt-current');
+    const wtGoal = document.getElementById('wt-goal');
+    const wtSummary = document.getElementById('wt-summary');
+    const wtPct = document.getElementById('wt-pct');
+    const wtBar = document.getElementById('wt-bar');
+    const wtHistory = document.getElementById('wt-history');
+    const wtLogInput = document.getElementById('wt-log-input');
+    const wtLogBtn = document.getElementById('wt-log-btn');
+    const wtReset = document.getElementById('wt-reset');
+
+    function saveWeightState() {
+      try { localStorage.setItem(WEIGHT_KEY, JSON.stringify(weightState)); } catch (e) {}
+    }
+
+    function updateWeightUI() {
+      if (!wtStart) return;
+      const s = parseFloat(weightState.start);
+      const c = parseFloat(weightState.current);
+      const g = parseFloat(weightState.goal);
+
+      if (!isNaN(s) && !isNaN(c) && !isNaN(g) && s > g) {
+        const lost = s - c;
+        const totalToLose = s - g;
+        const pct = Math.max(0, Math.min(100, Math.round((lost / totalToLose) * 100)));
+        const left = Math.max(0, c - g);
+        wtSummary.textContent = lost >= 0
+          ? `${lost.toFixed(1)} lbs lost • ${left.toFixed(1)} lbs to go`
+          : `${Math.abs(lost).toFixed(1)} lbs above start • ${left.toFixed(1)} lbs to go`;
+        wtPct.textContent = `${pct}%`;
+        wtBar.style.width = `${pct}%`;
+      } else {
+        wtSummary.textContent = 'Enter Start, Current & Goal to track';
+        wtPct.textContent = '0%';
+        wtBar.style.width = '0%';
+      }
+
+      wtHistory.innerHTML = '';
+      if (weightState.logs.length === 0) {
+        wtHistory.innerHTML = '<p class="text-muted italic py-1">No check-ins logged yet.</p>';
+      } else {
+        weightState.logs.slice().reverse().forEach((entry, revIdx) => {
+          const idx = weightState.logs.length - 1 - revIdx;
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between px-3 py-1.5 rounded-xl bg-cream/50 border border-borderWarm';
+          row.innerHTML = `
+            <span class="text-charcoal font-medium">${entry.weight} lbs</span>
+            <span class="text-muted">${entry.date}</span>
+            <button type="button" class="text-muted hover:text-terracotta text-[11px]" title="Remove">&times;</button>
+          `;
+          row.querySelector('button').addEventListener('click', () => {
+            weightState.logs.splice(idx, 1);
+            saveWeightState();
+            updateWeightUI();
+          });
+          wtHistory.appendChild(row);
+        });
+      }
+    }
+
+    if (wtStart) {
+      wtStart.value = weightState.start;
+      wtCurrent.value = weightState.current;
+      wtGoal.value = weightState.goal;
+
+      [wtStart, wtCurrent, wtGoal].forEach(el => {
+        el.addEventListener('input', () => {
+          weightState.start = wtStart.value;
+          weightState.current = wtCurrent.value;
+          weightState.goal = wtGoal.value;
+          saveWeightState();
+          updateWeightUI();
+        });
+      });
+
+      wtLogBtn.addEventListener('click', () => {
+        const val = parseFloat(wtLogInput.value);
+        if (isNaN(val) || val <= 0) return;
+        const today = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+        weightState.logs.push({ weight: val.toFixed(1), date: today });
+        weightState.current = val.toFixed(1);
+        wtCurrent.value = weightState.current;
+        wtLogInput.value = '';
+        saveWeightState();
+        updateWeightUI();
+      });
+
+      wtReset.addEventListener('click', () => {
+        weightState = { start: '', current: '', goal: '', logs: [] };
+        wtStart.value = '';
+        wtCurrent.value = '';
+        wtGoal.value = '';
+        saveWeightState();
+        updateWeightUI();
+      });
+
+      updateWeightUI();
+    }
+
+    // Appointments Checklist
+    const DEFAULT_APPTS = [
+      { id: 'a_pcp', label: 'Primary Care Physician (PCP)', checked: false, note: '' },
+      { id: 'a_gyn', label: 'Gynecologist', checked: false, note: '' },
+      { id: 'a_chiro', label: 'Chiropractor', checked: false, note: '' },
+      { id: 'a_pod', label: 'Podiatrist', checked: false, note: '' },
+      { id: 'a_opt', label: 'Optometrist', checked: false, note: '' },
+      { id: 'a_dent', label: 'Dentist', checked: false, note: '' },
+      { id: 'a_guard', label: 'Pick Up Dentist Mouth Guard', checked: false, note: '' }
+    ];
+
+    let apptState = loadAppts();
+
+    function loadAppts() {
+      try {
+        const saved = localStorage.getItem(APPT_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          return DEFAULT_APPTS.map(a => ({
+            ...a,
+            checked: parsed[a.id]?.checked ?? false,
+            note: parsed[a.id]?.note ?? ''
+          }));
+        }
+      } catch (e) {}
+      return DEFAULT_APPTS.map(a => ({ ...a }));
+    }
+
+    function saveAppts() {
+      try {
+        const map = {};
+        apptState.forEach(a => { map[a.id] = { checked: a.checked, note: a.note }; });
+        localStorage.setItem(APPT_KEY, JSON.stringify(map));
+      } catch (e) {}
+    }
+
+    function renderAppts() {
+      const list = document.getElementById('appt-list');
+      const countEl = document.getElementById('appt-count');
+      if (!list) return;
+
+      const done = apptState.filter(a => a.checked).length;
+      if (countEl) countEl.textContent = `${done} of ${apptState.length} Done`;
+
+      list.innerHTML = '';
+      apptState.forEach(a => {
+        const wrap = document.createElement('div');
+        wrap.className = `p-3.5 rounded-2xl border transition ${
+          a.checked ? 'bg-cream/60 border-sage/40' : 'bg-surface border-borderWarm hover:border-camel'
+        }`;
+
+        wrap.innerHTML = `
+          <div class="flex items-center gap-3">
+            <input type="checkbox" ${a.checked ? 'checked' : ''} class="custom-checkbox appearance-none w-5 h-5 rounded-md border border-muted/50 bg-surface shrink-0 cursor-pointer transition" />
+            <span class="text-sm font-medium flex-1 ${a.checked ? 'line-through text-muted' : 'text-charcoal'}">${a.label}</span>
+          </div>
+          <input type="text" value="${a.note.replace(/"/g, '&quot;')}" placeholder="Date or note (optional)..." class="mt-2 ml-8 w-[calc(100%-2rem)] bg-cream/40 border border-borderWarm/80 rounded-lg px-2.5 py-1 text-xs text-charcoal focus:outline-none focus:border-sage" />
+        `;
+
+        const cb = wrap.querySelector('input[type="checkbox"]');
+        const noteInput = wrap.querySelector('input[type="text"]');
+
+        cb.addEventListener('change', () => {
+          a.checked = cb.checked;
+          saveAppts();
+          renderAppts();
+        });
+
+        noteInput.addEventListener('input', () => {
+          a.note = noteInput.value;
+          saveAppts();
+        });
+
+        list.appendChild(wrap);
+      });
+    }
+
+    const apptResetBtn = document.getElementById('appt-reset');
+    if (apptResetBtn) {
+      apptResetBtn.addEventListener('click', () => {
+        apptState = DEFAULT_APPTS.map(a => ({ ...a }));
+        saveAppts();
+        renderAppts();
+      });
+    }
+
+    renderAppts();
+
+    // 6. Shop-Style Multi-Aisle Interactive Lookbook Gallery (Wardrobe, Tech & Essential Docs)
+    const LB_STATUS_KEY = 'gabby_korea_epik_2027_store_status_v2';
+    const LB_PENDING_KEY = 'gabby_korea_epik_2027_pending_purchase_v1';
+
+    const STORE_ITEMS = [
+      // ==================== AISLE 1: WARDROBE ====================
+      {
+        id: 'lb_heattech_top',
+        aisle: 'Wardrobe',
+        name: 'Thermal Base Layer Tops (Heattech)',
+        ko: '히트텍 상의 (Hi-teu-tek sang-ui)',
+        category: 'Tops',
+        occasions: ['School', 'At Home', 'Social', 'Necessities'],
+        qty: '3–4 pcs',
+        size: 'XL–2X',
+        price: 60,
+        priceRange: '$45–$65',
+        colors: ['#1F1E1C', '#F4EFE6', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E8E2D9] to-[#D8D0C5]',
+        icon: '🧶',
+        note: 'Essential under sweaters & blouses for chilly Feb/Mar Gyeonggi-do mornings.',
+        stores: [
+          { name: 'Uniqlo HEATTECH Crew Neck', price: '$19.90 ea', url: 'https://www.uniqlo.com/us/en/women/innerwear/heattech' },
+          { name: 'Amazon 32 Degrees Thermal Tops', price: '$24 (2-pack)', url: 'https://www.amazon.com/s?k=womens+thermal+base+layer+top+plus+size' },
+          { name: 'Target Cuddl Duds Warmth', price: '$22 ea', url: 'https://www.target.com/s?searchTerm=womens+thermal+base+layer+top' }
+        ]
+      },
+      {
+        id: 'lb_ls_basics',
+        aisle: 'Wardrobe',
+        name: 'Long-Sleeve Neutral Layering Tops',
+        ko: '긴팔 기본 티셔츠 (Gin-pal gi-bon ti-syeo-cheu)',
+        category: 'Tops',
+        occasions: ['School', 'Social', 'At Home'],
+        qty: '4–5 pcs',
+        size: 'XL–2X',
+        price: 75,
+        priceRange: '$60–$85',
+        colors: ['#1F1E1C', '#FAF8F5', '#8C5E4A', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EFEAE2] to-[#E2D9CC]',
+        icon: '👚',
+        note: 'Crew-neck & mock-neck basics. Modest neckline for school; easy to layer.',
+        stores: [
+          { name: 'Old Navy Luxe Crew-Neck Tee', price: '$16–$20 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+long+sleeve+crew+neck+tee' },
+          { name: 'Kohl’s Croft & Barrow Essentials', price: '$14–$18 ea', url: 'https://www.kohls.com/search.jsp?search=womens+long+sleeve+crewneck+tee' },
+          { name: 'Amazon Basics Fitted Long-Sleeve', price: '$18 (2-pack)', url: 'https://www.amazon.com/s?k=womens+long+sleeve+crew+neck+basic+tops+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_ss_tees',
+        aisle: 'Wardrobe',
+        name: 'Short-Sleeve Tees & Tanks',
+        ko: '반팔 티셔츠 (Ban-pal ti-syeo-cheu)',
+        category: 'Tops',
+        occasions: ['School', 'At Home', 'Social', 'Bedtime'],
+        qty: '4–5 pcs',
+        size: 'XL–2X',
+        price: 55,
+        priceRange: '$40–$65',
+        colors: ['#FAF8F5', '#1F1E1C', '#C4A482'],
+        defaultOwned: false,
+        swatchBg: 'from-[#F5F1EB] to-[#E8E0D5]',
+        icon: '👕',
+        note: 'For wearing under cardigans in heated classrooms and warmer spring days.',
+        stores: [
+          { name: 'Target A New Day Crew Tees', price: '$10–$12 ea', url: 'https://www.target.com/s?searchTerm=a+new+day+womens+short+sleeve+t+shirt' },
+          { name: 'Old Navy EveryWear Tees', price: '$12–$15 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+short+sleeve+tee' }
+        ]
+      },
+      {
+        id: 'lb_blouses',
+        aisle: 'Wardrobe',
+        name: 'Modest School Blouses',
+        ko: '단정한 블라우스 (Dan-jeong-han beul-la-u-seu)',
+        category: 'Tops',
+        occasions: ['School'],
+        qty: '3–4 pcs',
+        size: 'XL–2X',
+        price: 90,
+        priceRange: '$75–$110',
+        colors: ['#FAF8F5', '#C4A482', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EBE4DA] to-[#DED3C4]',
+        icon: '✨',
+        note: 'High-neck or collared options for orientation and first impressions at school.',
+        stores: [
+          { name: 'Kohl’s Nine West / Simply Vera', price: '$24–$32 ea', url: 'https://www.kohls.com/search.jsp?search=womens+work+blouse+plus+size' },
+          { name: 'Old Navy Workwear Blouses', price: '$25–$35 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+work+blouse' },
+          { name: 'Amazon Chiffon & Pleated Blouses', price: '$22–$28 ea', url: 'https://www.amazon.com/s?k=womens+modest+work+blouse+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_sweaters',
+        aisle: 'Wardrobe',
+        name: 'Chunky Knit Sweaters & Crewnecks',
+        ko: '니트 스웨터 (Ni-teu seu-we-teo)',
+        category: 'Tops',
+        occasions: ['School', 'Social', 'At Home'],
+        qty: '3–4 pcs',
+        size: 'XL–2X',
+        price: 105,
+        priceRange: '$85–$120',
+        colors: ['#8C5E4A', '#C4A482', '#4B554E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E6D5C8] to-[#D6BFA9]',
+        icon: '🧥',
+        note: 'Elevated neutral knits that blend right into Gyeonggi-do & Seoul cafe culture.',
+        stores: [
+          { name: 'Old Navy SoSoft Crew-Neck Sweaters', price: '$25–$35 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+crewneck+sweater' },
+          { name: 'Kohl’s Sonoma Goods For Life Sweaters', price: '$22–$30 ea', url: 'https://www.kohls.com/search.jsp?search=womens+pullover+sweater+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_cardigans',
+        aisle: 'Wardrobe',
+        name: 'Structured Cardigans & Blazers',
+        ko: '가디건 & 블레이저 (Ga-di-geon & beul-le-i-jeo)',
+        category: 'Layers & Outerwear',
+        occasions: ['School', 'Social'],
+        qty: '2–3 pcs',
+        size: 'XL–2X',
+        price: 85,
+        priceRange: '$70–$100',
+        colors: ['#1F1E1C', '#C4A482', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E2DBD1] to-[#CFC5B7]',
+        icon: '🧥',
+        note: 'Quick polish over tees or dresses; helps adjust to indoor school heating.',
+        stores: [
+          { name: 'Target Knox Rose / A New Day Cardigans', price: '$28–$35 ea', url: 'https://www.target.com/s?searchTerm=womens+cardigan+sweater' },
+          { name: 'Kohl’s Open-Front Cardigans', price: '$25–$34 ea', url: 'https://www.kohls.com/search.jsp?search=womens+cardigan+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_parka',
+        aisle: 'Wardrobe',
+        name: 'Heavy Winter Parka / Coat',
+        ko: '겨울 패딩 / 코트 (Gyeo-ul pae-ding)',
+        category: 'Layers & Outerwear',
+        occasions: ['School', 'Social', 'Necessities'],
+        qty: '1 pc',
+        size: 'XL–2X',
+        price: 120,
+        priceRange: '$90–$150',
+        colors: ['#1F1E1C', '#5C4D42'],
+        defaultOwned: true,
+        swatchBg: 'from-[#D8D3CC] to-[#C2BBB2]',
+        icon: '❄️',
+        note: 'Wear on your Feb 17 flight to save checked-bag weight!',
+        stores: [
+          { name: 'Columbia Plus Size Winter Jackets', price: '$110–$160', url: 'https://www.columbia.com/c/womens-plus-jackets/' },
+          { name: 'Amazon Orolay / Puffer Parka', price: '$89–$130', url: 'https://www.amazon.com/s?k=womens+warm+winter+parka+plus+size' }
+        ]
+      },
+      {
+        id: 'lb_slacks',
+        aisle: 'Wardrobe',
+        name: 'Tailored Wide-Leg Slacks / Ponte Pants',
+        ko: '와이드 슬랙스 (Wa-i-deu seul-laek-seu)',
+        category: 'Bottoms',
+        occasions: ['School', 'Social'],
+        qty: '3–4 pcs',
+        size: 'XL–2X',
+        price: 120,
+        priceRange: '$95–$140',
+        colors: ['#1F1E1C', '#6E685F', '#C4A482'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E5E0D8] to-[#D2CBC0]',
+        icon: '👖',
+        note: 'Comfortable, stretchy waistbands for long teaching days.',
+        stores: [
+          { name: 'Old Navy Pixie / Taylor Wide-Leg Trousers', price: '$32–$40 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+wide+leg+trousers+petite' },
+          { name: 'Amazon Tapata / G4Free Petite Dress Pants', price: '$30–$36 ea', url: 'https://www.amazon.com/s?k=womens+petite+wide+leg+work+pants+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_jeans',
+        aisle: 'Wardrobe',
+        name: 'Dark Wash Jeans / Weekend Trousers',
+        ko: '청바지 (Cheong-ba-ji)',
+        category: 'Bottoms',
+        occasions: ['Social', 'At Home'],
+        qty: '2 pcs',
+        size: 'XL–2X',
+        price: 80,
+        priceRange: '$60–$95',
+        colors: ['#2C3E50', '#1F1E1C'],
+        defaultOwned: false,
+        swatchBg: 'from-[#DCE2E8] to-[#C6D0DA]',
+        icon: '👖',
+        note: 'For weekend outings, content filming, and casual days.',
+        stores: [
+          { name: 'Old Navy Wow / OG Straight Jeans', price: '$30–$40 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+straight+jeans+petite' },
+          { name: 'Target Universal Thread Jeans', price: '$28–$36 ea', url: 'https://www.target.com/s?searchTerm=universal+thread+womens+jeans' }
+        ]
+      },
+      {
+        id: 'lb_heattech_bottoms',
+        aisle: 'Wardrobe',
+        name: 'Long Johns / Thermal Leggings',
+        ko: '히트텍 레깅스 (Hi-teu-tek re-ging-seu)',
+        category: 'Bottoms',
+        occasions: ['School', 'At Home', 'Social', 'Necessities'],
+        qty: '3–4 pcs',
+        size: 'XL–2X',
+        price: 55,
+        priceRange: '$45–$65',
+        colors: ['#1F1E1C', '#6E685F'],
+        defaultOwned: false,
+        swatchBg: 'from-[#DED9D2] to-[#CCC5BC]',
+        icon: '🩳',
+        note: 'Layer invisibly under wide-leg slacks on sub-zero mornings.',
+        stores: [
+          { name: 'Uniqlo HEATTECH Leggings', price: '$19.90 ea', url: 'https://www.uniqlo.com/us/en/women/innerwear/heattech' },
+          { name: 'Amazon Fleece-Lined Thermal Leggings', price: '$22–$28 (2-pack)', url: 'https://www.amazon.com/s?k=womens+thermal+base+layer+leggings+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_lounge_pants',
+        aisle: 'Wardrobe',
+        name: 'Soft Lounge Pants / Joggers',
+        ko: '홈웨어 바지 (Hom-we-eo ba-ji)',
+        category: 'Bottoms',
+        occasions: ['At Home', 'Bedtime'],
+        qty: '2–3 pcs',
+        size: 'XL–2X',
+        price: 50,
+        priceRange: '$40–$60',
+        colors: ['#6E685F', '#C4A482', '#1F1E1C'],
+        defaultOwned: false,
+        swatchBg: 'from-[#ECE6DE] to-[#DBD3C7]',
+        icon: '🛋️',
+        note: 'Cozy for relaxing in your Gyeonggi-do apartment after school.',
+        stores: [
+          { name: 'Target Stars Above / Auden Lounge Pants', price: '$20–$25 ea', url: 'https://www.target.com/s?searchTerm=womens+lounge+joggers' },
+          { name: 'Old Navy Dynamic Fleece Joggers', price: '$22–$28 ea', url: 'https://oldnavy.gap.com/browse/search.do?searchText=womens+joggers' }
+        ]
+      },
+      {
+        id: 'lb_pajamas',
+        aisle: 'Wardrobe',
+        name: 'Pajama Sets (Warm & Breathable)',
+        ko: '잠옷 세트 (Jam-ot se-teu)',
+        category: 'Undergarments & Bedtime',
+        occasions: ['Bedtime', 'At Home'],
+        qty: '2–3 sets',
+        size: 'XL–2X',
+        price: 60,
+        priceRange: '$45–$70',
+        colors: ['#C4A482', '#6B7B6E', '#FAF8F5'],
+        defaultOwned: false,
+        swatchBg: 'from-[#F2EBE3] to-[#E5DACE]',
+        icon: '🌙',
+        note: 'Ondol floor heating can make apartments super toasty at night.',
+        stores: [
+          { name: 'Target Auden / Colsie Pajama Sets', price: '$22–$28 ea', url: 'https://www.target.com/s?searchTerm=womens+pajama+set' },
+          { name: 'Amazon Ekouaer Soft Pajama Sets', price: '$24–$30 ea', url: 'https://www.amazon.com/s?k=ekouaer+womens+pajama+set+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_undergarments',
+        aisle: 'Wardrobe',
+        name: 'Underwear & Bras (2 Weeks Supply)',
+        ko: '속옷 (Sog-ot)',
+        category: 'Undergarments & Bedtime',
+        occasions: ['Necessities', 'School', 'At Home', 'Social', 'Bedtime'],
+        qty: '10–14 days',
+        size: 'Your fit',
+        price: 85,
+        priceRange: '$65–$100',
+        colors: ['#1F1E1C', '#C4A482', '#8C5E4A'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EFE6DF] to-[#DFD2C7]',
+        icon: '🎀',
+        note: 'Bring enough for 1.5–2 weeks between laundry days (limited local sizing).',
+        stores: [
+          { name: 'Target Auden Bras & Multi-Packs', price: '$15–$25', url: 'https://www.target.com/s?searchTerm=auden+womens+underwear+pack' },
+          { name: 'Amazon Hanes / Warner’s Essentials', price: '$18–$28', url: 'https://www.amazon.com/s?k=womens+cotton+underwear+multipack+xl+2x' }
+        ]
+      },
+      {
+        id: 'lb_socks',
+        aisle: 'Wardrobe',
+        name: 'Thick Thermal & Crew Socks',
+        ko: '양말 (Yang-mal)',
+        category: 'Undergarments & Bedtime',
+        occasions: ['Necessities', 'School', 'At Home', 'Social'],
+        qty: '10–12 pairs',
+        size: '8.5W / 9',
+        price: 30,
+        priceRange: '$20–$35',
+        colors: ['#FAF8F5', '#1F1E1C', '#8C5E4A'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E9E4DC] to-[#D7CFC3]',
+        icon: '🧦',
+        note: 'Bring cute, hole-free socks—you take shoes off at school & homes!',
+        stores: [
+          { name: 'Amazon Crew & Merino Wool Sock Packs', price: '$16–$24 (6-pack)', url: 'https://www.amazon.com/s?k=womens+neutral+crew+socks+pack' },
+          { name: 'Target A New Day Crew Socks', price: '$10–$14 (6-pack)', url: 'https://www.target.com/s?searchTerm=womens+crew+socks+pack' }
+        ]
+      },
+      {
+        id: 'lb_indoor_shoes',
+        aisle: 'Wardrobe',
+        name: 'Indoor School Slip-Ons (Sil-nae-hwa)',
+        ko: '실내화 (Sil-nae-hwa)',
+        category: 'Shoes',
+        occasions: ['School', 'Necessities'],
+        qty: '1 pair',
+        size: '8.5W / 9',
+        price: 45,
+        priceRange: '$35–$55',
+        colors: ['#1F1E1C', '#8C5E4A'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E6DDD4] to-[#D5C9BC]',
+        icon: '🥿',
+        note: 'Dedicated clean pair of loafers or slip-on sneakers worn only inside school.',
+        stores: [
+          { name: 'Amazon Wide-Width Loafers / Slip-Ons', price: '$32–$45', url: 'https://www.amazon.com/s?k=womens+wide+width+slip+on+loafers+8.5+wide' },
+          { name: 'DSW Wide-Width Loafers & Flats', price: '$40–$60', url: 'https://www.dsw.com/en/us/browse/womens+wide+loafers' }
+        ]
+      },
+      {
+        id: 'lb_ugg_docs',
+        aisle: 'Wardrobe',
+        name: 'Ugg Talisman & Doc Martens',
+        ko: '어그 & 닥터마틴 부츠 (Eo-geu & Dak-teo-ma-tin)',
+        category: 'Shoes',
+        occasions: ['Social', 'School', 'Necessities'],
+        qty: '2 pairs',
+        size: 'Owned',
+        price: 260,
+        priceRange: 'Already Owned',
+        colors: ['#8C5E4A', '#1F1E1C'],
+        defaultOwned: true,
+        swatchBg: 'from-[#E4D5C7] to-[#D1BCAA]',
+        icon: '🥾',
+        note: 'Wear the heaviest pair on the plane; ideal for commutes & weekends.',
+        stores: [
+          { name: 'Already in Your Closet', price: '$0', url: 'https://www.ugg.com' }
+        ]
+      },
+      {
+        id: 'lb_winter_acc',
+        aisle: 'Wardrobe',
+        name: 'Beanie, Gloves & Scarf Set',
+        ko: '목도리 & 장갑 (Mok-do-ri & jang-gap)',
+        category: 'Accessories',
+        occasions: ['Social', 'School', 'Necessities'],
+        qty: '1 set',
+        size: 'One Size',
+        price: 35,
+        priceRange: '$25–$40',
+        colors: ['#C4A482', '#1F1E1C', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E8E2D8] to-[#D7CFC2]',
+        icon: '🧣',
+        note: 'Keep in your carry-on or coat pockets for icy Incheon wind.',
+        stores: [
+          { name: 'Amazon Touchscreen Knit Hat/Scarf/Glove Set', price: '$22–$30', url: 'https://www.amazon.com/s?k=womens+winter+beanie+scarf+touchscreen+gloves+set' },
+          { name: 'Target Universal Thread Winter Accessories', price: '$15–$25', url: 'https://www.target.com/s?searchTerm=womens+winter+hat+and+gloves' }
+        ]
+      },
+
+      // ==================== AISLE 2: ESSENTIAL TECH & VLOG KIT ====================
+      {
+        id: 'tech_iphone',
+        aisle: 'Essential Tech',
+        name: 'iPhone 16 Pro Max + Energizer MagSafe',
+        ko: '아이폰 16 프로 맥스 & 보조배터리',
+        category: 'Filming & Power',
+        occasions: ['Filming', 'Daily Carry', 'Travel'],
+        qty: '1 set',
+        size: 'Owned',
+        price: 1200,
+        priceRange: 'Already Owned',
+        colors: ['#1F1E1C', '#C4A482'],
+        defaultOwned: true,
+        swatchBg: 'from-[#E5E0D8] to-[#D4CEC4]',
+        icon: '📱',
+        note: 'Primary 4K vlog camera + MagSafe power bank (keep MagSafe in carry-on!).',
+        stores: [
+          { name: 'Already Owned', price: '$0', url: 'https://www.apple.com' }
+        ]
+      },
+      {
+        id: 'tech_macbook',
+        aisle: 'Essential Tech',
+        name: 'MacBook Air M3 (15-inch)',
+        ko: '맥북 에어 M3 (Maek-buk E-eo)',
+        category: 'Editing & School',
+        occasions: ['Editing', 'School', 'Travel'],
+        qty: '1 laptop',
+        size: 'Owned',
+        price: 1299,
+        priceRange: 'Already Owned',
+        colors: ['#6E685F', '#1F1E1C'],
+        defaultOwned: true,
+        swatchBg: 'from-[#DCE1E5] to-[#C8CFD6]',
+        icon: '💻',
+        note: 'For CapCut / Final Cut vlog editing and school lesson prep.',
+        stores: [
+          { name: 'Already Owned', price: '$0', url: 'https://www.apple.com' }
+        ]
+      },
+      {
+        id: 'tech_adapters',
+        aisle: 'Essential Tech',
+        name: 'Type C & Type F Power Adapters (Korea 220V)',
+        ko: '한국 여행용 어댑터 (Han-guk eo-daep-teo)',
+        category: 'Filming & Power',
+        occasions: ['Travel', 'Daily Carry', 'Editing'],
+        qty: '3–4 pack',
+        size: '220V / 60Hz',
+        price: 22,
+        priceRange: '$18–$28',
+        colors: ['#FAF8F5', '#1F1E1C'],
+        defaultOwned: false,
+        swatchBg: 'from-[#ECE8E0] to-[#DDD7CC]',
+        icon: '🔌',
+        note: 'Type F (Schuko) fits snugly into recessed Korean wall outlets.',
+        stores: [
+          { name: 'Amazon Ceptics Type F Korea Adapter (3-Pack)', price: '$18.99', url: 'https://www.amazon.com/s?k=ceptics+type+f+korea+travel+adapter' },
+          { name: 'Best Buy / Target European Type C/F Adapter', price: '$20–$25', url: 'https://www.target.com/s?searchTerm=european+travel+adapter+type+c+f' }
+        ]
+      },
+      {
+        id: 'tech_djimic',
+        aisle: 'Essential Tech',
+        name: 'DJI Mic Mini (2 TX + 1 RX + Charging Case)',
+        ko: 'DJI 무선 마이크 (Mu-seon ma-i-keu)',
+        category: 'Filming & Power',
+        occasions: ['Filming', 'Daily Carry'],
+        qty: '1 kit',
+        size: 'USB-C',
+        price: 99,
+        priceRange: '$75–$99',
+        colors: ['#1F1E1C'],
+        defaultOwned: false,
+        swatchBg: 'from-[#DFDBD4] to-[#CCC6BC]',
+        icon: '🎙️',
+        note: 'Crisp wireless audio for @Gabbyunfiltered street vlogs & sit-down chats.',
+        stores: [
+          { name: 'B&H Photo Video (Check Student Edu)', price: '$79–$99', url: 'https://www.bhphotovideo.com/c/search?q=DJI%20Mic%20Mini' },
+          { name: 'Amazon Official DJI Store', price: '$89–$99', url: 'https://www.amazon.com/s?k=DJI+Mic+Mini+2+TX+1+RX+Charging+Case' },
+          { name: 'Best Buy DJI Mic Mini', price: '$99', url: 'https://www.bestbuy.com/site/searchpage.jsp?st=DJI+Mic+Mini' }
+        ]
+      },
+      {
+        id: 'tech_ssd',
+        aisle: 'Essential Tech',
+        name: '1TB or 2TB USB-C External SSD',
+        ko: '외장 SSD 하드의 (Oe-jang SSD)',
+        category: 'Editing & School',
+        occasions: ['Editing', 'Filming'],
+        qty: '1 drive',
+        size: '1TB–2TB',
+        price: 115,
+        priceRange: '$95–$140',
+        colors: ['#1F1E1C', '#8C5E4A'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E5DDD5] to-[#D4C7BA]',
+        icon: '💾',
+        note: 'Offload 4K iPhone vlog footage directly via USB-C so your phone never fills up.',
+        stores: [
+          { name: 'Amazon Samsung T7 Shield 1TB/2TB SSD', price: '$99–$139', url: 'https://www.amazon.com/s?k=samsung+t7+shield+1tb+external+ssd' },
+          { name: 'Best Buy SanDisk Extreme / Samsung T7', price: '$105–$145', url: 'https://www.bestbuy.com/site/searchpage.jsp?st=samsung+t7+1tb+ssd' }
+        ]
+      },
+      {
+        id: 'tech_tripod',
+        aisle: 'Essential Tech',
+        name: 'MagSafe Tripod / Selfie Stick & OctoBuddy',
+        ko: '맥세이프 삼각대 (Maek-se-i-peu sam-gak-dae)',
+        category: 'Filming & Power',
+        occasions: ['Filming', 'Daily Carry'],
+        qty: '1 set',
+        size: 'MagSafe',
+        price: 42,
+        priceRange: '$35–$50',
+        colors: ['#1F1E1C', '#C4A482'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EDE6DC] to-[#DDD2C3]',
+        icon: '🤳',
+        note: 'Hands-free filming at cafes, apartments, and Gyeonggi-do sightseeing.',
+        stores: [
+          { name: 'Amazon MagSafe Tripod Selfie Stick + Remote', price: '$28–$36', url: 'https://www.amazon.com/s?k=magsafe+tripod+selfie+stick+iphone' },
+          { name: 'Amazon OctoBuddy Suction Phone Mount', price: '$12–$15', url: 'https://www.amazon.com/s?k=octobuddy+magsafe' }
+        ]
+      },
+      {
+        id: 'tech_esim',
+        aisle: 'Essential Tech',
+        name: '30-Day Korean Travel eSIM (Pre-Installed)',
+        ko: '한국 eSIM 요금제 (Han-guk eSIM)',
+        category: 'Connectivity',
+        occasions: ['Travel', 'Daily Carry'],
+        qty: '30 days',
+        size: 'Digital QR',
+        price: 35,
+        priceRange: '$25–$40',
+        colors: ['#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#DCE3DD] to-[#C6D1C8]',
+        icon: '📶',
+        note: 'Buy & install 3–7 days before Feb 17; turn on after landing at Incheon.',
+        stores: [
+          { name: 'Airalo South Korea 30-Day eSIM', price: '$26–$38', url: 'https://www.airalo.com/south-korea-esim' },
+          { name: 'Kimchi Mobile Korea Data eSIM', price: '$25–$35', url: 'https://www.kimchimobile.com' },
+          { name: 'KT / SKT Roaming Korea eSIM', price: '$30–$40', url: 'https://roaming.kt.com' }
+        ]
+      },
+      {
+        id: 'tech_luggage_gear',
+        aisle: 'Essential Tech',
+        name: 'Digital Luggage Scale, AirTags & Packing Cubes',
+        ko: '수하물 저울 & 압축 파우치',
+        category: 'Travel Gear',
+        occasions: ['Travel'],
+        qty: '1 bundle',
+        size: '4-pc set',
+        price: 48,
+        priceRange: '$40–$55',
+        colors: ['#C4A482', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EAE3D8] to-[#D9CFC0]',
+        icon: '🧳',
+        note: 'Keep both free checked bags under 50 lbs (23 kg) and track them in transit.',
+        stores: [
+          { name: 'Amazon Etekcity Digital Luggage Scale', price: '$11.99', url: 'https://www.amazon.com/s?k=etekcity+digital+luggage+scale' },
+          { name: 'Amazon Compression Packing Cubes Set', price: '$22–$28', url: 'https://www.amazon.com/s?k=compression+packing+cubes+for+travel' },
+          { name: 'Target / Apple AirTag Single or 4-Pack', price: '$29–$79', url: 'https://www.target.com/s?searchTerm=apple+airtag' }
+        ]
+      },
+
+      // ==================== AISLE 3: ESSENTIAL DOCUMENTS ====================
+      {
+        id: 'doc_passport_visa',
+        aisle: 'Essential Docs',
+        name: 'Valid Passport + Approved E-2 Visa',
+        ko: '여권 & E-2 비자 (Yeo-gwon & E-2 bi-ja)',
+        category: 'Immigration & Flight',
+        occasions: ['Carry-On Mandatory', 'Immigration'],
+        qty: 'Original',
+        size: 'Carry-On',
+        price: 0,
+        priceRange: 'Already Done ($0)',
+        colors: ['#1F1E1C', '#8C5E4A'],
+        defaultOwned: true,
+        swatchBg: 'from-[#E4DDD3] to-[#D3C9BC]',
+        icon: '🛂',
+        note: 'Never pack in checked luggage! Keep in your personal item at all times.',
+        stores: [
+          { name: 'Already Completed & Approved', price: '$0', url: 'https://www.visa.go.kr' }
+        ]
+      },
+      {
+        id: 'doc_noa',
+        aisle: 'Essential Docs',
+        name: 'Printed EPIK Notice of Appointment (NOA) & Contract',
+        ko: '합격통지서 & 계약서 (Hap-gyeok-tong-ji-seo)',
+        category: 'Immigration & Flight',
+        occasions: ['Carry-On Mandatory', 'School Onboarding'],
+        qty: '2 copies',
+        size: 'Printed',
+        price: 5,
+        priceRange: '$0–$5 (Print)',
+        colors: ['#FAF8F5', '#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EDEAE4] to-[#DED9CF]',
+        icon: '📄',
+        note: 'Print 2 copies of your NOA, contract, and flight itinerary for immigration.',
+        stores: [
+          { name: 'Print at Home / Staples Print & Marketing', price: '~$3–$5', url: 'https://www.staples.com/services/printing/' },
+          { name: 'FedEx Office Document Printing', price: '~$3–$5', url: 'https://www.office.fedex.com' }
+        ]
+      },
+      {
+        id: 'doc_photos',
+        aisle: 'Essential Docs',
+        name: 'Color Passport Photos (3.5 × 4.5 cm)',
+        ko: '여권용 증명사진 (Yeo-gwon-yong jeung-myeong-sa-jin)',
+        category: 'RC & Medical',
+        occasions: ['Carry-On Mandatory', 'Immigration'],
+        qty: '4–6 photos',
+        size: '3.5×4.5cm',
+        price: 17,
+        priceRange: '$15–$18',
+        colors: ['#FAF8F5', '#C4A482'],
+        defaultOwned: false,
+        swatchBg: 'from-[#F0EBE3] to-[#E1D9CC]',
+        icon: '📸',
+        note: 'White background; needed for your Residence Card (RC) and EPIK medical check.',
+        stores: [
+          { name: 'Walgreens Passport Photo Service', price: '$16.99', url: 'https://photo.walgreens.com/store/passport-photos' },
+          { name: 'CVS Photo Passport Prints', price: '$16.99', url: 'https://www.cvs.com/photo/passport-photos' }
+        ]
+      },
+      {
+        id: 'doc_earrival',
+        aisle: 'Essential Docs',
+        name: 'Korea e-Arrival Card (Submit Within 3 Days of Flight)',
+        ko: '전자입국신고서 (Jeon-ja-ip-guk-sin-go-seo)',
+        category: 'Immigration & Flight',
+        occasions: ['Carry-On Mandatory', 'Immigration'],
+        qty: 'Online',
+        size: 'Free',
+        price: 0,
+        priceRange: 'Free ($0)',
+        colors: ['#6B7B6E'],
+        defaultOwned: false,
+        swatchBg: 'from-[#DCE3DD] to-[#C6D1C8]',
+        icon: '📲',
+        note: 'Submit online at e-arrivalcard.go.kr between Feb 14–17 before boarding.',
+        stores: [
+          { name: 'Official Korea e-Arrival Card Portal', price: 'Free ($0)', url: 'https://www.e-arrivalcard.go.kr' }
+        ]
+      },
+      {
+        id: 'doc_8802',
+        aisle: 'Essential Docs',
+        name: 'IRS Form 8802 (For Form 6166 Tax Exemption)',
+        ko: '미국 거주자 증명서 신청 (Form 8802)',
+        category: 'Taxes & Banking',
+        occasions: ['School Onboarding'],
+        qty: '1 filing',
+        size: 'Optional',
+        price: 105,
+        priceRange: '$105 Fee',
+        colors: ['#8C5E4A'],
+        defaultOwned: false,
+        swatchBg: 'from-[#EADFD7] to-[#D9C8BC]',
+        icon: '🏛️',
+        note: 'Waives Korean income tax (~₩44k–₩66k/mo) for your first 2 years in Korea.',
+        stores: [
+          { name: 'Pay.gov Form 8802 User Fee Payment', price: '$105.00', url: 'https://www.pay.gov/public/form/start/16220832' },
+          { name: 'IRS Form 8802 Instructions & PDF', price: 'Official Info', url: 'https://www.irs.gov/forms-pubs/about-form-8802' }
+        ]
+      },
+      {
+        id: 'doc_apostille_copies',
+        aisle: 'Essential Docs',
+        name: 'Backup Copies of Apostilled Degree & FBI Check',
+        ko: '아포스티유 학위 & 범죄경력증명서 사본',
+        category: 'Taxes & Banking',
+        occasions: ['School Onboarding', 'Carry-On Mandatory'],
+        qty: '2 copies',
+        size: 'PDF + Print',
+        price: 5,
+        priceRange: '$0–$5',
+        colors: ['#1F1E1C', '#C4A482'],
+        defaultOwned: false,
+        swatchBg: 'from-[#E8E2D8] to-[#D7CFC2]',
+        icon: '🗂️',
+        note: 'Save PDFs to Google Drive/iCloud + keep printed copies in a waterproof folder.',
+        stores: [
+          { name: 'Amazon Waterproof Accordion Document Folder', price: '$9–$13', url: 'https://www.amazon.com/s?k=waterproof+travel+document+organizer+folder' }
+        ]
+      }
+    ];
+
+    const AISLE_META = {
+      'Wardrobe': {
+        label: 'Wardrobe (옷장)',
+        balanceTitle: 'Remaining Wardrobe Balance',
+        row1Label: 'Shop by Vibe',
+        row2Label: 'Category',
+        occasions: ['All', 'School', 'At Home', 'Social', 'Bedtime', 'Necessities'],
+        categories: ['All', 'Tops', 'Bottoms', 'Layers & Outerwear', 'Undergarments & Bedtime', 'Shoes', 'Accessories']
+      },
+      'Essential Tech': {
+        label: 'Essential Tech (전자기기)',
+        balanceTitle: 'Remaining Tech & Vlog Balance',
+        row1Label: 'Use Case',
+        row2Label: 'Category',
+        occasions: ['All', 'Filming', 'Editing', 'Daily Carry', 'Travel', 'School'],
+        categories: ['All', 'Filming & Power', 'Editing & School', 'Connectivity', 'Travel Gear']
+      },
+      'Essential Docs': {
+        label: 'Essential Docs (필수 서류)',
+        balanceTitle: 'Remaining Docs & Fees Balance',
+        row1Label: 'When Needed',
+        row2Label: 'Category',
+        occasions: ['All', 'Carry-On Mandatory', 'Immigration', 'School Onboarding'],
+        categories: ['All', 'Immigration & Flight', 'RC & Medical', 'Taxes & Banking']
+      }
+    };
+
+    let activeAisle = 'Wardrobe';
+    let activeLbOccasion = 'All';
+    let activeLbCategory = 'All';
+    let activeLbStatus = 'All'; // 'All' | 'Need to Buy' | 'Already Have'
+
+    // Map of item.id -> true (Already Have / Bought) | false (Need to Buy)
+    let storeOwnedMap = loadStoreOwnedMap();
+
+    function loadStoreOwnedMap() {
+      const base = {};
+      STORE_ITEMS.forEach(item => { base[item.id] = !!item.defaultOwned; });
+      try {
+        const raw = localStorage.getItem(LB_STATUS_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          Object.keys(parsed).forEach(k => {
+            if (typeof parsed[k] === 'boolean') base[k] = parsed[k];
+          });
+        }
+      } catch (e) {}
+      return base;
+    }
+
+    function saveStoreOwnedMap() {
+      try { localStorage.setItem(LB_STATUS_KEY, JSON.stringify(storeOwnedMap)); } catch (e) {}
+    }
+
+    // Pending Purchase Confirmation Banner (triggers when returning to tab or reloading after clicking a store link)
+    function checkPendingPurchase() {
+      const banner = document.getElementById('purchase-confirm-banner');
+      if (!banner) return;
+      try {
+        const raw = localStorage.getItem(LB_PENDING_KEY);
+        if (!raw) {
+          banner.classList.add('hidden');
+          return;
+        }
+        const pending = JSON.parse(raw);
+        const item = STORE_ITEMS.find(i => i.id === pending.itemId);
+        if (!item) {
+          localStorage.removeItem(LB_PENDING_KEY);
+          banner.classList.add('hidden');
+          return;
+        }
+        document.getElementById('confirm-item-title').textContent =
+          `Did you purchase "${item.name}" at ${pending.storeName}?`;
+        document.getElementById('confirm-item-sub').textContent =
+          `Confirming will mark it as Bought and deduct $${item.price} from your ${item.aisle} balance.`;
+        banner.classList.remove('hidden');
+
+        document.getElementById('confirm-yes-btn').onclick = () => {
+          storeOwnedMap[item.id] = true;
+          saveStoreOwnedMap();
+          localStorage.removeItem(LB_PENDING_KEY);
+          banner.classList.add('hidden');
+          renderLbGallery();
+        };
+
+        document.getElementById('confirm-no-btn').onclick = () => {
+          localStorage.removeItem(LB_PENDING_KEY);
+          banner.classList.add('hidden');
+        };
+      } catch (e) {}
+    }
+
+    window.addEventListener('focus', checkPendingPurchase);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) checkPendingPurchase();
+    });
+
+    // Store Links Modal
+    const storeModal = document.getElementById('store-modal');
+    const storeModalClose = document.getElementById('store-modal-close');
+
+    function openStoreModal(item) {
+      if (!storeModal) return;
+      document.getElementById('modal-item-name').textContent = item.name;
+      document.getElementById('modal-item-price').textContent =
+        `${item.ko} • Estimated Budget: $${item.price} (${item.priceRange})`;
+
+      const linksWrap = document.getElementById('modal-store-links');
+      linksWrap.innerHTML = '';
+
+      item.stores.forEach(st => {
+        const a = document.createElement('a');
+        a.href = st.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className = 'flex items-center justify-between gap-3 p-3.5 rounded-2xl border border-borderWarm bg-cream/50 hover:border-terracotta hover:bg-cream transition group';
+        a.innerHTML = `
+          <div>
+            <p class="text-sm font-semibold text-charcoal group-hover:text-terracotta transition">${st.name}</p>
+            <p class="text-[11px] text-muted">Opens store in new tab &rarr;</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-surface border border-borderWarm text-xs font-semibold text-charcoal shrink-0">${st.price}</span>
+        `;
+        a.addEventListener('click', () => {
+          try {
+            localStorage.setItem(LB_PENDING_KEY, JSON.stringify({
+              itemId: item.id,
+              storeName: st.name,
+              ts: Date.now()
+            }));
+          } catch (e) {}
+          storeModal.classList.add('hidden');
+          // Also show the banner right away so when they switch back it's waiting at the top
+          setTimeout(checkPendingPurchase, 300);
+        });
+        linksWrap.appendChild(a);
+      });
+
+      const markBtn = document.getElementById('modal-mark-bought-btn');
+      markBtn.onclick = () => {
+        storeOwnedMap[item.id] = true;
+        saveStoreOwnedMap();
+        localStorage.removeItem(LB_PENDING_KEY);
+        storeModal.classList.add('hidden');
+        checkPendingPurchase();
+        renderLbGallery();
+      };
+
+      storeModal.classList.remove('hidden');
+    }
+
+    if (storeModalClose) {
+      storeModalClose.addEventListener('click', () => storeModal.classList.add('hidden'));
+    }
+    if (storeModal) {
+      storeModal.addEventListener('click', (e) => {
+        if (e.target === storeModal) storeModal.classList.add('hidden');
+      });
+    }
+
+    function renderLbTabs() {
+      const aisleWrap = document.getElementById('lb-aisle-tabs');
+      const occWrap = document.getElementById('lb-occasion-tabs');
+      const catWrap = document.getElementById('lb-category-tabs');
+      const statusWrap = document.getElementById('lb-status-tabs');
+      if (!aisleWrap || !occWrap || !catWrap || !statusWrap) return;
+
+      const meta = AISLE_META[activeAisle];
+      document.getElementById('lb-balance-label').textContent = meta.balanceTitle;
+      document.getElementById('lb-row1-label').textContent = meta.row1Label;
+      document.getElementById('lb-row2-label').textContent = meta.row2Label;
+
+      // Aisle buttons
+      aisleWrap.innerHTML = '';
+      Object.keys(AISLE_META).forEach(aisleKey => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const active = aisleKey === activeAisle;
+        btn.className = `px-3 py-2.5 rounded-2xl text-xs font-semibold transition text-center ${
+          active
+            ? 'bg-charcoal text-cream shadow-sm'
+            : 'bg-cream text-muted hover:text-charcoal border border-borderWarm'
+        }`;
+        btn.textContent = AISLE_META[aisleKey].label;
+        btn.addEventListener('click', () => {
+          activeAisle = aisleKey;
+          activeLbOccasion = 'All';
+          activeLbCategory = 'All';
+          renderLbTabs();
+          renderLbGallery();
+        });
+        aisleWrap.appendChild(btn);
+      });
+
+      // Occasion buttons
+      occWrap.innerHTML = '';
+      meta.occasions.forEach(occ => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const active = occ === activeLbOccasion;
+        btn.className = `px-3.5 py-1.5 rounded-full text-xs font-medium transition ${
+          active ? 'bg-terracotta text-white shadow-sm' : 'bg-cream text-muted hover:text-charcoal border border-borderWarm'
+        }`;
+        btn.textContent = occ;
+        btn.addEventListener('click', () => {
+          activeLbOccasion = occ;
+          renderLbTabs();
+          renderLbGallery();
+        });
+        occWrap.appendChild(btn);
+      });
+
+      // Category buttons
+      catWrap.innerHTML = '';
+      meta.categories.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const active = cat === activeLbCategory;
+        btn.className = `px-3.5 py-1.5 rounded-full text-xs font-medium transition ${
+          active ? 'bg-charcoal text-cream shadow-sm' : 'bg-cream text-muted hover:text-charcoal border border-borderWarm'
+        }`;
+        btn.textContent = cat;
+        btn.addEventListener('click', () => {
+          activeLbCategory = cat;
+          renderLbTabs();
+          renderLbGallery();
+        });
+        catWrap.appendChild(btn);
+      });
+
+      // Ownership Status buttons
+      statusWrap.innerHTML = '';
+      ['All', 'Need to Buy', 'Already Have'].forEach(st => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const active = st === activeLbStatus;
+        btn.className = `px-3.5 py-1.5 rounded-full text-xs font-medium transition ${
+          active ? 'bg-sage text-white shadow-sm' : 'bg-cream text-muted hover:text-charcoal border border-borderWarm'
+        }`;
+        btn.textContent = st;
+        btn.addEventListener('click', () => {
+          activeLbStatus = st;
+          renderLbTabs();
+          renderLbGallery();
+        });
+        statusWrap.appendChild(btn);
+      });
+    }
+
+    function renderLbGallery() {
+      const grid = document.getElementById('lb-gallery-grid');
+      const showingEl = document.getElementById('lb-showing-count');
+      const remBalEl = document.getElementById('lb-remaining-balance');
+      const totValEl = document.getElementById('lb-total-value');
+      const ownedSumEl = document.getElementById('lb-owned-summary');
+      if (!grid) return;
+
+      const aisleItems = STORE_ITEMS.filter(i => i.aisle === activeAisle);
+
+      // Calculate Remaining Balance for the active aisle:
+      // Every item starts at its full estimated price; if Already Have / Bought, $0 remains to spend!
+      const totalAisleCost = aisleItems.reduce((sum, i) => sum + (i.price || 0), 0);
+      const remainingCost = aisleItems.reduce((sum, i) => sum + (storeOwnedMap[i.id] ? 0 : (i.price || 0)), 0);
+      const readyCount = aisleItems.filter(i => storeOwnedMap[i.id]).length;
+
+      if (remBalEl) remBalEl.textContent = formatUSD(remainingCost);
+      if (totValEl) totValEl.textContent = `remaining of ${formatUSD(totalAisleCost)} total`;
+      if (ownedSumEl) ownedSumEl.textContent = `${readyCount} / ${aisleItems.length} Ready`;
+
+      const filtered = aisleItems.filter(item => {
+        const isOwned = !!storeOwnedMap[item.id];
+        const matchOcc = activeLbOccasion === 'All' || item.occasions.includes(activeLbOccasion);
+        const matchCat = activeLbCategory === 'All' || item.category === activeLbCategory;
+        const matchSt =
+          activeLbStatus === 'All' ||
+          (activeLbStatus === 'Already Have' && isOwned) ||
+          (activeLbStatus === 'Need to Buy' && !isOwned);
+        return matchOcc && matchCat && matchSt;
+      });
+
+      if (showingEl) showingEl.textContent = `Showing ${filtered.length} of ${aisleItems.length} items`;
+
+      grid.innerHTML = '';
+      if (filtered.length === 0) {
+        grid.innerHTML = '<div class="col-span-full text-center py-12 bg-surface border border-borderWarm rounded-3xl text-sm text-muted">No items match your current filters. Try setting a filter back to <strong>All</strong>.</div>';
+        return;
+      }
+
+      filtered.forEach(item => {
+        const isOwned = !!storeOwnedMap[item.id];
+        const card = document.createElement('article');
+        card.className = `group bg-surface rounded-3xl border overflow-hidden shadow-editorial hover:shadow-editorialHover transition flex flex-col ${
+          isOwned ? 'border-sage/70 bg-cream/20' : 'border-borderWarm hover:border-camel'
+        }`;
+
+        const colorDots = item.colors.map(hex =>
+          `<span class="w-3 h-3 rounded-full border border-black/10" style="background-color:${hex}"></span>`
+        ).join('');
+
+        const occTags = item.occasions.slice(0, 3).map(o =>
+          `<span class="px-2 py-0.5 rounded-full bg-cream border border-borderWarm text-[10px] text-muted font-medium">${o}</span>`
+        ).join('');
+
+        const priceCornerText = item.price > 0 ? `$${item.price} est.` : 'Free ($0)';
+
+        card.innerHTML = `
+          <div class="relative h-32 bg-gradient-to-br ${item.swatchBg} flex items-center justify-center">
+            <span class="text-5xl group-hover:scale-110 transition-transform duration-300 select-none">${item.icon}</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider ${
+              isOwned ? 'bg-sage text-white' : 'bg-terracotta text-white'
+            }">
+              ${isOwned ? '✓ Already Have' : 'Need to Buy'}
+            </span>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold bg-surface/95 text-charcoal border border-borderWarm shadow-sm">
+              ${priceCornerText}
+            </span>
+          </div>
+
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div>
+              <p class="text-[10px] uppercase tracking-widest text-terracotta font-semibold">${item.category}</p>
+              <h3 class="font-editorial text-lg font-medium text-charcoal leading-snug mt-0.5 ${isOwned ? 'opacity-75' : ''}">${item.name}</h3>
+              <p class="text-[11px] text-muted italic mb-1.5">${item.ko}</p>
+              <p class="text-xs text-muted leading-relaxed">${item.note}</p>
+            </div>
+
+            <div class="space-y-3 pt-3 border-t border-borderWarm/60">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-medium text-charcoal">${item.qty} &bull; <span class="text-muted font-normal">${item.size}</span></span>
+                <div class="flex items-center gap-1">${colorDots}</div>
+              </div>
+              <div class="flex flex-wrap gap-1">${occTags}</div>
+
+              <!-- Already Have vs Buy Action Row -->
+              <div class="grid grid-cols-2 gap-2 pt-1">
+                <button type="button" class="btn-already-have py-2 px-2.5 rounded-xl text-[11px] font-semibold transition border ${
+                  isOwned
+                    ? 'bg-sage text-white border-sage'
+                    : 'bg-cream text-charcoal border-borderWarm hover:border-sage'
+                }">
+                  ${isOwned ? '✓ Have / Bought' : 'Already Have'}
+                </button>
+                <button type="button" class="btn-buy-item py-2 px-2.5 rounded-xl text-[11px] font-semibold transition border ${
+                  isOwned
+                    ? 'bg-surface text-muted border-borderWarm hover:text-charcoal'
+                    : 'bg-charcoal text-cream border-charcoal hover:bg-terracotta hover:border-terracotta'
+                }">
+                  Buy (${item.priceRange})
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+
+        card.querySelector('.btn-already-have').addEventListener('click', () => {
+          storeOwnedMap[item.id] = !storeOwnedMap[item.id];
+          saveStoreOwnedMap();
+          renderLbGallery();
+        });
+
+        card.querySelector('.btn-buy-item').addEventListener('click', () => {
+          openStoreModal(item);
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    const lbResetBtn = document.getElementById('lb-reset-btn');
+    if (lbResetBtn) {
+      lbResetBtn.addEventListener('click', () => {
+        STORE_ITEMS.filter(i => i.aisle === activeAisle).forEach(i => {
+          storeOwnedMap[i.id] = !!i.defaultOwned;
+        });
+        saveStoreOwnedMap();
+        renderLbGallery();
+      });
+    }
+
+    renderLbTabs();
+    renderLbGallery();
+    checkPendingPurchase();
+
+    // 7. Daily Korean Study Accountability Journal (localStorage + Photo Compression)
+    const STUDY_STORAGE_KEY = 'gabby_korea_epik_2027_study_journal_v1';
+    let studyEntries = [];
+    try {
+      const savedStudy = localStorage.getItem(STUDY_STORAGE_KEY);
+      if (savedStudy) studyEntries = JSON.parse(savedStudy);
+    } catch (e) {}
+
+    function saveStudyEntries() {
+      try {
+        localStorage.setItem(STUDY_STORAGE_KEY, JSON.stringify(studyEntries));
+      } catch (e) {
+        console.warn('Study journal storage limit reached', e);
+      }
+    }
+
+    // Set default date input to today
+    const studyDateInput = document.getElementById('study-date');
+    if (studyDateInput && !studyDateInput.value) {
+      studyDateInput.value = new Date().toISOString().split('T')[0];
+    }
+
+    // Update countdown to Feb 17, 2027
+    const countdownEl = document.getElementById('study-countdown-text');
+    if (countdownEl) {
+      const now = new Date();
+      const flightDate = new Date('2027-02-17T07:05:00');
+      const diffDays = Math.max(0, Math.ceil((flightDate - now) / (1000 * 60 * 60 * 24)));
+      countdownEl.textContent = `${diffDays} Days Left Until Feb 17 • 화이팅! (Hwa-i-ting!)`;
+    }
+
+    function compressImageFile(file, maxWidth = 720, quality = 0.72) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const scale = Math.min(1, maxWidth / img.width);
+            const canvas = document.createElement('canvas');
+            canvas.width = Math.round(img.width * scale);
+            canvas.height = Math.round(img.height * scale);
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = () => resolve(null);
+          img.src = ev.target.result;
+        };
+        reader.onerror = () => resolve(null);
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function renderStudyEntries() {
+      const list = document.getElementById('study-entries-list');
+      const streakBadge = document.getElementById('study-streak-badge');
+      if (!list) return;
+
+      if (streakBadge) {
+        streakBadge.textContent = `${studyEntries.length} ${studyEntries.length === 1 ? 'Day' : 'Days'} Logged`;
+      }
+
+      list.innerHTML = '';
+      if (studyEntries.length === 0) {
+        list.innerHTML = `
+          <div class="bg-surface border border-borderWarm rounded-3xl p-8 text-center shadow-editorial">
+            <p class="font-editorial text-xl text-charcoal mb-1">Start Your Korean Study Streak! ✨</p>
+            <p class="text-xs text-muted">Log today's lesson, app, or screenshot on the left to start building your pre-departure journal.</p>
+          </div>
+        `;
+        return;
+      }
+
+      studyEntries.slice().reverse().forEach((entry, revIdx) => {
+        const realIdx = studyEntries.length - 1 - revIdx;
+        const card = document.createElement('article');
+        card.className = 'bg-surface border border-borderWarm rounded-3xl p-5 sm:p-6 shadow-editorial space-y-3';
+
+        const cleanUrl = (entry.url || '').trim();
+        const href = cleanUrl
+          ? (cleanUrl.startsWith('http://') || cleanUrl.startsWith('https://') ? cleanUrl : `https://${cleanUrl}`)
+          : '';
+
+        const urlHtml = cleanUrl
+          ? `<a href="${href}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream border border-borderWarm text-xs font-medium text-terracotta hover:border-terracotta transition">🔗 ${cleanUrl}</a>`
+          : '';
+
+        const photoHtml = entry.photo
+          ? `<div class="pt-2"><img src="${entry.photo}" alt="Korean study proof" class="w-full max-h-64 object-cover rounded-2xl border border-borderWarm" /></div>`
+          : '';
+
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-3 py-1 rounded-full bg-sage/15 text-sage text-xs font-semibold">📅 ${entry.date}</span>
+            <button type="button" class="text-xs text-muted hover:text-terracotta transition" title="Delete entry">Delete</button>
+          </div>
+          <p class="text-sm text-charcoal leading-relaxed whitespace-pre-line">${entry.activity}</p>
+          ${urlHtml ? `<div>${urlHtml}</div>` : ''}
+          ${photoHtml}
+        `;
+
+        card.querySelector('button').addEventListener('click', () => {
+          studyEntries.splice(realIdx, 1);
+          saveStudyEntries();
+          renderStudyEntries();
+        });
+
+        list.appendChild(card);
+      });
+    }
+
+    const studyForm = document.getElementById('study-form');
+    if (studyForm) {
+      studyForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const dateVal = document.getElementById('study-date').value;
+        const activityVal = document.getElementById('study-activity').value.trim();
+        const urlVal = document.getElementById('study-url').value.trim();
+        const photoInput = document.getElementById('study-photo');
+
+        if (!dateVal || !activityVal) return;
+
+        let photoData = null;
+        if (photoInput && photoInput.files && photoInput.files[0]) {
+          photoData = await compressImageFile(photoInput.files[0]);
+        }
+
+        studyEntries.push({
+          date: dateVal,
+          activity: activityVal,
+          url: urlVal,
+          photo: photoData
+        });
+        saveStudyEntries();
+        renderStudyEntries();
+
+    // 8. Korean Growth Journal, Quote of the Day, Voice Reflection & Daily Zen
+    const GROWTH_STORAGE_KEY = 'gabby_korea_epik_2027_growth_journal_v1';
+
+    const DAILY_QUOTES = [
+      { ko: '천리길도 한 걸음부터', rom: 'Cheon-ri-gil-do han geo-reum-bu-teo', en: 'A journey of a thousand miles begins with a single step.' },
+      { ko: '시작이 반이다', rom: 'Si-jak-i ban-i-da', en: 'Starting is already half the battle.' },
+      { ko: '고생 끝에 낙이 온다', rom: 'Go-saeng kkeut-e nak-i on-da', en: 'At the end of hardship comes happiness.' },
+      { ko: '잘 될 거야', rom: 'Jal doel geo-ya', en: 'Everything is going to work out.' },
+      { ko: '늦었다고 생각할 때가 가장 빠르다', rom: 'Neu-jeot-da-go saeng-gak-hal ttae-ga ga-jang ppa-reu-da', en: 'The moment you think it is too late is actually the earliest.' }
+    ];
+
+    const GROWTH_PROMPTS = [
+      {
+        q: 'How will you process the first wave of culture shock or loneliness when everything feels unfamiliar?',
+        hw: 'Write down 3 low-energy comforts (a show, a snack, a playlist, or a friend to FaceTime) you can lean on during a hard week in Gyeonggi-do.'
+      },
+      {
+        q: 'How do you plan to make genuine friends—both Korean and fellow EPIK teachers—without draining your social battery?',
+        hw: 'Pick 1 community space you want to try in your first month (a cafe club, language exchange, gym, or church/volunteer group).'
+      },
+      {
+        q: 'What boundaries will you set around your money, energy, and time when you are tempted to say yes to everything?',
+        hw: 'Decide on a simple monthly "fun money" cap in Won before your first paycheck arrives.'
+      },
+      {
+        q: 'When homesickness hits on a random Tuesday night, what will you remind yourself about why you chose Korea?',
+        hw: 'Write a 2-sentence pep talk to Future Gabby for the first time you miss Ohio.'
+      },
+      {
+        q: 'What part of being a foreign English teacher excites you most—and what part makes you feel impostor syndrome?',
+        hw: 'List 2 strengths you already bring into the classroom (patience, creativity, warmth, storytelling).'
+      }
+    ];
+
+    const ZEN_RESETS = [
+      {
+        poseTitle: "Danjeon Hip & Lower-Back Release (아기 자세)",
+        poseDesc: 'Kneel on the floor, sit back on your heels, and reach your arms forward with your forehead resting down. Focus on letting warmth sink into your lower back and hips.',
+        poseUrl: 'https://www.youtube.com/results?search_query=childs+pose+korean+stretching+tutorial',
+        medTitle: 'Danjeon Belly Breathing (단전호흡)',
+        medDesc: 'Traditional Korean Kuksundo practice: place both hands 2 inches below your belly button. Inhale slowly for 4s filling your lower belly, exhale gently for 6s. Repeat 5 times.',
+        medUrl: 'https://www.youtube.com/results?search_query=danjeon+breathing+korean+meditation+tutorial'
+      },
+      {
+        poseTitle: 'Korean Neck & Shoulder Release (목/어깨 스트레칭)',
+        poseDesc: 'Sit tall with a relaxed jaw, drop your chin toward your chest, and slowly circle your head right and left to release desk and packing tension.',
+        poseUrl: 'https://www.youtube.com/results?search_query=korean+neck+and+shoulder+stretching+routine',
+        medTitle: 'Jang-Saeng Walking / Grounding Breath',
+        medDesc: 'Inhale 4s through your nose, pause softly for 2s, and sigh out slowly for 6s while dropping your shoulders away from your ears. Repeat 5 rounds.',
+        medUrl: 'https://www.youtube.com/results?search_query=4+6+breathing+exercise+guided+short'
+      },
+      {
+        poseTitle: 'Legs Up the Wall / L-Stretch (다리 붓기 빼기)',
+        poseDesc: 'A classic Korean evening routine for swelling and tired feet: lie on your back with your legs resting straight up a wall for 3–5 minutes.',
+        poseUrl: 'https://www.youtube.com/results?search_query=legs+up+the+wall+korean+evening+stretch',
+        medTitle: 'Mindful Tea / Warm Water Pause (차 명상)',
+        medDesc: 'Sip warm water or barley tea slowly with zero phone scrolling. Notice the warmth traveling down to your stomach and name 3 small wins from today.',
+        medUrl: 'https://www.youtube.com/results?search_query=korean+tea+meditation+relaxing'
+      }
+    ];
+
+    let quoteIdx = 0;
+    let promptIdx = 0;
+    let zenIdx = 0;
+    let growthEntries = [];
+
+    try {
+      const savedGrowth = localStorage.getItem(GROWTH_STORAGE_KEY);
+      if (savedGrowth) growthEntries = JSON.parse(savedGrowth);
+    } catch (e) {}
+
+    function saveGrowthEntries() {
+      try { localStorage.setItem(GROWTH_STORAGE_KEY, JSON.stringify(growthEntries)); } catch (e) {}
+    }
+
+    function renderQuote() {
+      const q = DAILY_QUOTES[quoteIdx];
+      document.getElementById('daily-quote-ko').textContent = q.ko;
+      document.getElementById('daily-quote-rom').textContent = q.rom;
+      document.getElementById('daily-quote-en').textContent = `“${q.en}”`;
+    }
+
+    function renderGrowthPrompt() {
+      const p = GROWTH_PROMPTS[promptIdx];
+      document.getElementById('growth-prompt-text').textContent = p.q;
+      document.getElementById('growth-homework-text').textContent = p.hw;
+    }
+
+    function renderZen() {
+      const z = ZEN_RESETS[zenIdx];
+      document.getElementById('zen-pose-title').textContent = z.poseTitle;
+      document.getElementById('zen-pose-desc').textContent = z.poseDesc;
+      const poseLink = document.getElementById('zen-pose-link');
+      if (poseLink && z.poseUrl) poseLink.href = z.poseUrl;
+      document.getElementById('zen-med-title').textContent = z.medTitle;
+      document.getElementById('zen-med-desc').textContent = z.medDesc;
+      const medLink = document.getElementById('zen-med-link');
+      if (medLink && z.medUrl) medLink.href = z.medUrl;
+    }
+
+    function renderGrowthEntries() {
+      const list = document.getElementById('growth-entries-list');
+      const countEl = document.getElementById('growth-count-label');
+      if (!list) return;
+      if (countEl) countEl.textContent = `${growthEntries.length} Saved`;
+
+      list.innerHTML = '';
+      if (growthEntries.length === 0) {
+        list.innerHTML = '<p class="text-xs text-muted italic">No reflections saved yet. Speak or type your first honest entry above!</p>';
+        return;
+      }
+
+      growthEntries.slice().reverse().forEach((entry, revIdx) => {
+        const realIdx = growthEntries.length - 1 - revIdx;
+        const card = document.createElement('div');
+        card.className = 'p-3.5 rounded-2xl bg-cream/50 border border-borderWarm space-y-1.5';
+        card.innerHTML = `
+          <div class="flex items-center justify-between text-[11px]">
+            <span class="font-semibold text-sage">${entry.date}</span>
+            <button type="button" class="text-muted hover:text-terracotta">Delete</button>
+          </div>
+          <p class="text-[11px] font-medium text-terracotta">${entry.prompt}</p>
+          <p class="text-xs text-charcoal leading-relaxed whitespace-pre-line">${entry.text}</p>
+        `;
+        card.querySelector('button').addEventListener('click', () => {
+          growthEntries.splice(realIdx, 1);
+          saveGrowthEntries();
+          renderGrowthEntries();
+        });
+        list.appendChild(card);
+      });
+    }
+
+    document.getElementById('next-quote-btn')?.addEventListener('click', () => {
+      quoteIdx = (quoteIdx + 1) % DAILY_QUOTES.length;
+      renderQuote();
+    });
+
+    // Talk-Back Speech Coach (Text-to-Speech + Gentle Pronunciation Feedback)
+    function speakKorean(text, rate = 0.85) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'ko-KR';
+      utter.rate = rate;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function speakEnglish(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-US';
+      utter.rate = 0.95;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function showCoachFeedback(html) {
+      const box = document.getElementById('speech-coach-feedback');
+      if (!box) return;
+      box.innerHTML = html;
+      box.classList.remove('hidden');
+    }
+
+    document.getElementById('speak-quote-btn')?.addEventListener('click', () => {
+      const q = DAILY_QUOTES[quoteIdx];
+      speakKorean(q.ko, 0.8);
+      showCoachFeedback(`<strong>🔊 Listening:</strong> ${q.ko} <span class="text-muted italic">(${q.rom})</span> — Tap <strong>Practice Speaking</strong> when you're ready to try!`);
+    });
+
+    const practiceQuoteBtn = document.getElementById('practice-quote-btn');
+    if (practiceQuoteBtn && SpeechRecognition) {
+      const koRec = new SpeechRecognition();
+      koRec.lang = 'ko-KR';
+      koRec.continuous = false;
+      koRec.interimResults = false;
+
+      practiceQuoteBtn.addEventListener('click', () => {
+        try {
+          practiceQuoteBtn.textContent = '👂 Listening...';
+          showCoachFeedback('Go ahead and say the Korean quote out loud—take your time!');
+          koRec.start();
+        } catch (e) {}
+      });
+
+      koRec.onresult = (event) => {
+        const heard = event.results[0][0].transcript.trim();
+        const target = DAILY_QUOTES[quoteIdx].ko;
+        const cleanHeard = heard.replace(/\s+/g, '');
+        const cleanTarget = target.replace(/\s+/g, '');
+
+        if (cleanHeard.includes(cleanTarget.slice(0, 3)) || cleanTarget.includes(cleanHeard.slice(0, 3))) {
+          showCoachFeedback(`<strong>🎉 Amazing job!</strong> I heard: <em>"${heard}"</em>. You're getting really close to native rhythm!`);
+          speakEnglish('Amazing job! You sounded great. Keep going!');
+        } else {
+          showCoachFeedback(`<strong>💛 Gentle tip:</strong> I heard <em>"${heard}"</em>. Let's listen to <strong>${target}</strong> <span class="italic">(${DAILY_QUOTES[quoteIdx].rom})</span> slowly and try once more!`);
+          speakEnglish('Good try! Listen closely and repeat after me.');
+          setTimeout(() => speakKorean(target, 0.65), 2200);
+        }
+      };
+
+      koRec.onend = () => {
+        practiceQuoteBtn.textContent = '🎙️ Practice Speaking';
+      };
+
+      koRec.onerror = () => {
+        practiceQuoteBtn.textContent = '🎙️ Practice Speaking';
+        showCoachFeedback('I couldn\'t catch that clearly—no worries! Tap <strong>Hear Quote</strong> first or try again closer to your mic.');
+      };
+    } else if (practiceQuoteBtn) {
+      practiceQuoteBtn.addEventListener('click', () => {
+        showCoachFeedback('Tip: Open this page in <strong>Safari</strong> or <strong>Chrome</strong> on your iPhone to use the live Talk-Back Speech Coach!');
+      });
+    }
+
+    renderQuote();
+    renderGrowthPrompt();
+    renderZen();
+    renderGrowthEntries();
+
+    // 9. Daily Wellness & Supplement Habits Tracker (auto-resets daily via date key)
+    const HABITS_STORAGE_KEY = 'gabby_korea_epik_2027_daily_habits_v1';
+    const DEFAULT_HABITS = [
+      { id: 'h_protein', label: '1 Protein Shake', note: 'Daily fuel' },
+      { id: 'h_oxy', label: 'OxyGreens', note: 'Need to buy more soon' },
+      { id: 'h_lymph', label: 'Lymphatic Drops', note: 'Daily drops' },
+      { id: 'h_chloro', label: 'Chlorophyll', note: 'Daily green boost' },
+      { id: 'h_vit', label: 'Vitamins / Future Supplements', note: 'Ready when you add them' },
+      { id: 'h_study', label: 'Korean Study Check-In', note: 'Even 5 minutes counts' },
+      { id: 'h_zen', label: '2-Min Yoga / Breathing Reset', note: 'Calm mind, steady pace' }
+    ];
+
+    function getTodayHabitKey() {
+      return new Date().toISOString().split('T')[0];
+    }
+
+    function loadHabitsState() {
+      const today = getTodayHabitKey();
+      try {
+        const raw = localStorage.getItem(HABITS_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed.date === today && parsed.checks) {
+    // 12. In-Korea Integrated Bucket List Mode (Auto-switches Feb 19, 2027 or manual toggle)
+    const BUCKET_KEY = 'gabby_korea_epik_2027_bucket_v2';
+    const MATCHA_KEY = 'gabby_korea_epik_2027_matcha_v1';
+
+    const BUCKET_CATEGORIES = ['All', 'Matcha & Cafes', 'Everyday Korean Food', 'Travel & Flights', 'Neighborhoods & Life'];
+
+    const BUCKET_ITEMS = [
+      // Neighborhoods & Life
+      { id: 'bk1', cat: 'Neighborhoods & Life', title: 'First Convenience Store Haul (CU / GS25)', sub: 'Grab banana milk, triangle kimbap & iced coffee' },
+      { id: 'bk2', cat: 'Neighborhoods & Life', title: 'Set Up My Gyeonggi-do Apartment', sub: 'Daiso & Emart essentials run + cozy vlog tour' },
+      { id: 'bk3', cat: 'Neighborhoods & Life', title: 'Visit Olive Young in Person', sub: 'Restock K-beauty routine at Korean prices' },
+      { id: 'bk4', cat: 'Neighborhoods & Life', title: 'Complete EPIK Medical Check & RC', sub: 'Pick up Residence Card & open Korean bank' },
+      { id: 'bk5', cat: 'Neighborhoods & Life', title: 'First Day Teaching at My School', sub: 'Wear indoor slippers (sil-nae-hwa) & take a selfie' },
+      { id: 'bk6', cat: 'Neighborhoods & Life', title: 'Explore Hongdae Street & Live Busking', sub: 'Evening walk, indie shops & street snacks' },
+      { id: 'bk7', cat: 'Neighborhoods & Life', title: 'Film a Seongsu-dong Cafe Vlog', sub: 'First big @Gabbyunfiltered Korea cafe day' },
+      { id: 'bk8', cat: 'Neighborhoods & Life', title: 'Explore Euljiro (Hipjiro) & Gwangjang Market', sub: 'Old-school Seoul alleys & local eats' },
+      { id: 'bk9', cat: 'Neighborhoods & Life', title: 'Han River Sunset Picnic', sub: 'Ramen by the river with new friends' },
+      { id: 'bk10', cat: 'Neighborhoods & Life', title: 'Join a Local Hobby or Language Exchange', sub: 'Make genuine friends outside of school' },
+      { id: 'bk11', cat: 'Neighborhoods & Life', title: 'Visit a Local Jjimjilbang (Korean Spa)', sub: 'Relax in the sauna + drink sikhye & eggs' },
+      { id: 'bk12', cat: 'Neighborhoods & Life', title: 'Celebrate First Paycheck + Allowances', sub: 'Save a chunk & treat myself to a nice dinner' },
+
+      // Travel & Flights
+      { id: 'tr1', cat: 'Travel & Flights', title: 'Fly to Jeju Island (제주도)', sub: 'Hallasan views, orange cafes & coastal drives' },
+      { id: 'tr2', cat: 'Travel & Flights', title: 'Ride KTX to Busan (부산)', sub: 'Haeundae beach, Gwangalli & seafood market' },
+      { id: 'tr3', cat: 'Travel & Flights', title: 'Take an International Flight to Taiwan', sub: 'Night markets, bubble tea & Taipei day trips' },
+      { id: 'tr4', cat: 'Travel & Flights', title: 'Visit Another Asian Country (Japan / Thailand / Vietnam)', sub: 'Use school vacation for a quick stamp in the passport' },
+      { id: 'tr5', cat: 'Travel & Flights', title: 'Weekend in Gyeongju or Jeonju', sub: 'Historic hanok villages & local food' },
+
+      // Everyday Integrated Korean Foods (Daily Staples)
+      { id: 'fd1', cat: 'Everyday Korean Food', title: 'Kimchi-jjigae (김치찌개)', sub: 'Comforting daily pork or tuna kimchi stew' },
+      { id: 'fd2', cat: 'Everyday Korean Food', title: 'Doenjang-jjigae (된장찌개)', sub: 'Classic fermented soybean paste stew with tofu' },
+      { id: 'fd3', cat: 'Everyday Korean Food', title: 'Sundubu-jjigae (순두부찌개)', sub: 'Silky soft tofu stew w/ egg cracked in hot' },
+      { id: 'fd4', cat: 'Everyday Korean Food', title: 'Gukbap (국밥 — Pork or Beef Soup w/ Rice)', sub: 'Everyday neighborhood comfort meal' },
+      { id: 'fd5', cat: 'Everyday Korean Food', title: 'Kongnamul-guk (콩나물국)', sub: 'Light soybean sprout soup locals eat daily' },
+      { id: 'fd6', cat: 'Everyday Korean Food', title: 'Jeyuk-bokkeum (제육볶음)', sub: 'Spicy stir-fried pork lunchbox favorite' },
+      { id: 'fd7', cat: 'Everyday Korean Food', title: 'Samgyetang (삼계탕)', sub: 'Ginseng chicken soup for energy & summer heat' },
+      { id: 'fd8', cat: 'Everyday Korean Food', title: 'Kalguksu & Sujebi (칼국수 / 수제비)', sub: 'Knife-cut & hand-torn noodle soup on rainy days' },
+      { id: 'fd9', cat: 'Everyday Korean Food', title: 'Naengmyeon (냉면)', sub: 'Icy cold buckwheat noodles for hot Korean summers' },
+      { id: 'fd10', cat: 'Everyday Korean Food', title: 'Bossam & Banchan Set (보쌈 / 백반)', sub: 'Everyday home-style rice + side dishes spread' },
+      { id: 'fd11', cat: 'Everyday Korean Food', title: 'Local Bunsik Gimbap & Ramyeon (분식)', sub: 'Neighborhood snack shop lunch like a local' }
+    ];
+
+    let activeBucketCat = 'All';
+    let bucketChecks = {};
+    try { bucketChecks = JSON.parse(localStorage.getItem(BUCKET_KEY) || '{}'); } catch (e) {}
+
+    let matchaSpots = Array.from({ length: 5 }, (_, i) => ({ name: '', rating: 0, note: '' }));
+    try {
+      const savedM = JSON.parse(localStorage.getItem(MATCHA_KEY) || 'null');
+      if (Array.isArray(savedM) && savedM.length === 5) matchaSpots = savedM;
+    } catch (e) {}
+
+    function renderMatchaRater() {
+      const wrap = document.getElementById('matcha-rater-wrap');
+      const grid = document.getElementById('matcha-spots-grid');
+      const badge = document.getElementById('matcha-count-badge');
+      if (!grid || !wrap) return;
+
+      wrap.classList.toggle('hidden', activeBucketCat !== 'All' && activeBucketCat !== 'Matcha & Cafes');
+
+      const ratedCount = matchaSpots.filter(s => s.name.trim() && s.rating > 0).length;
+      if (badge) badge.textContent = `${ratedCount} / 5 Rated`;
+
+      grid.innerHTML = '';
+      matchaSpots.forEach((spot, idx) => {
+        const card = document.createElement('div');
+        card.className = 'bg-white/10 border border-white/15 rounded-xl p-3 space-y-2';
+        const stars = [1, 2, 3, 4, 5].map(n =>
+          `<button type="button" data-star="${n}" class="text-base leading-none ${spot.rating >= n ? 'text-camel' : 'text-white/30'} hover:scale-110 transition">★</button>`
+        ).join('');
+        card.innerHTML = `
+          <p class="text-[10px] uppercase tracking-widest text-camel font-semibold">Matcha Spot #${idx + 1}</p>
+          <input type="text" value="${spot.name.replace(/"/g, '&quot;')}" placeholder="Cafe name & neighborhood..." class="w-full bg-white/10 border border-white/20 rounded-lg px-2.5 py-1.5 text-xs text-white placeholder:text-cream/50 focus:outline-none focus:border-camel" />
+          <div class="flex items-center gap-1">${stars}</div>
+          <input type="text" value="${spot.note.replace(/"/g, '&quot;')}" placeholder="Tasting note (oat, sweet, earthy)..." class="w-full bg-white/5 border border-white/15 rounded-lg px-2.5 py-1 text-[11px] text-cream placeholder:text-cream/40 focus:outline-none focus:border-camel" />
+        `;
+        const [nameIn, noteIn] = card.querySelectorAll('input');
+        nameIn.addEventListener('input', () => {
+          spot.name = nameIn.value;
+          try { localStorage.setItem(MATCHA_KEY, JSON.stringify(matchaSpots)); } catch (e) {}
+          const rc = matchaSpots.filter(s => s.name.trim() && s.rating > 0).length;
+          if (badge) badge.textContent = `${rc} / 5 Rated`;
+        });
+        noteIn.addEventListener('input', () => {
+          spot.note = noteIn.value;
+          try { localStorage.setItem(MATCHA_KEY, JSON.stringify(matchaSpots)); } catch (e) {}
+        });
+        card.querySelectorAll('button[data-star]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            spot.rating = parseInt(btn.getAttribute('data-star'), 10);
+            try { localStorage.setItem(MATCHA_KEY, JSON.stringify(matchaSpots)); } catch (e) {}
+            renderMatchaRater();
+          });
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    function renderBucketTabs() {
+      const wrap = document.getElementById('bucket-filter-tabs');
+      if (!wrap) return;
+      wrap.innerHTML = '';
+      BUCKET_CATEGORIES.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const active = cat === activeBucketCat;
+        btn.className = `px-3.5 py-1.5 rounded-full text-xs font-semibold transition ${
+          active ? 'bg-terracotta text-white' : 'bg-white/10 text-cream/80 hover:bg-white/20 border border-white/15'
+        }`;
+        btn.textContent = cat;
+        btn.addEventListener('click', () => {
+          activeBucketCat = cat;
+          renderBucketTabs();
+          renderMatchaRater();
+          renderBucketList();
+        });
+        wrap.appendChild(btn);
+      });
+    }
+
+    function renderBucketList() {
+      const grid = document.getElementById('bucket-list-grid');
+      const badge = document.getElementById('bucket-count-badge');
+      if (!grid) return;
+      const done = BUCKET_ITEMS.filter(b => !!bucketChecks[b.id]).length;
+      if (badge) badge.textContent = `${done} / ${BUCKET_ITEMS.length} Done`;
+
+      const filtered = activeBucketCat === 'All'
+        ? BUCKET_ITEMS
+        : BUCKET_ITEMS.filter(b => b.cat === activeBucketCat);
+
+      grid.innerHTML = '';
+      filtered.forEach(item => {
+        const checked = !!bucketChecks[item.id];
+        const card = document.createElement('label');
+        card.className = `flex items-start gap-3 p-3.5 rounded-2xl border cursor-pointer transition ${
+          checked ? 'bg-sage/30 border-sage text-cream' : 'bg-white/5 border-white/15 hover:border-camel text-cream'
+        }`;
+        card.innerHTML = `
+          <input type="checkbox" ${checked ? 'checked' : ''} class="custom-checkbox appearance-none mt-0.5 w-4 h-4 rounded border border-white/40 bg-transparent shrink-0 cursor-pointer" />
+          <div>
+            <p class="text-[10px] uppercase tracking-wider text-camel font-semibold">${item.cat}</p>
+            <p class="text-xs font-semibold ${checked ? 'line-through opacity-75' : 'text-white'}">${item.title}</p>
+            <p class="text-[11px] text-cream/70 mt-0.5">${item.sub}</p>
+          </div>
+        `;
+        card.querySelector('input').addEventListener('change', (e) => {
+          bucketChecks[item.id] = e.target.checked;
+          try { localStorage.setItem(BUCKET_KEY, JSON.stringify(bucketChecks)); } catch (err) {}
+          renderBucketList();
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    // Daily Quote Test Notification Button
+    document.getElementById('quote-notify-btn')?.addEventListener('click', async () => {
+      const q = DAILY_QUOTES[quoteIdx];
+      if (!('Notification' in window)) {
+        showCoachFeedback('Your browser does not support direct web notifications—use <strong>Apple Shortcuts → Automation → 8:00 AM</strong> to show the quote on your lock screen!');
+        return;
+      }
+      const perm = await Notification.requestPermission();
+      if (perm === 'granted') {
+        new Notification('🇰🇷 Today\'s Korean Quote', {
+          body: `${q.ko} (${q.rom}) — “${q.en}”`
+        });
+        showCoachFeedback('<strong>✅ Notification sent!</strong> For daily morning delivery even when closed, add a quick <strong>Apple Shortcuts</strong> automation.');
+      } else {
+        showCoachFeedback('Notifications were blocked. Allow them in Safari/Browser settings or use <strong>Apple Shortcuts</strong> for daily lock-screen quotes.');
+      }
+    });
+
+    renderBucketTabs();
+    renderMatchaRater();
+    renderBucketList();
+    applyKoreaModeUI();
+
+    // 13. Protein Powder Brand Tracker
+    const PROT_BRAND_KEY = 'gabby_korea_epik_2027_protein_brands_v1';
+    let proteinBrands = [];
+    try { proteinBrands = JSON.parse(localStorage.getItem(PROT_BRAND_KEY) || '[]'); } catch (e) {}
+
+    function renderProteinBrands() {
+      const list = document.getElementById('protein-brand-history');
+      if (!list) return;
+      list.innerHTML = '';
+      if (proteinBrands.length === 0) {
+        list.innerHTML = '<p class="text-muted italic">No brands logged yet—add your current protein powder above!</p>';
+        return;
+      }
+      proteinBrands.slice().reverse().forEach((b, revIdx) => {
+        const realIdx = proteinBrands.length - 1 - revIdx;
+        const badgeColor = b.fit === 'works' ? 'bg-sage/20 text-sage' : b.fit === 'okay' ? 'bg-camel/25 text-charcoal' : 'bg-terracotta/20 text-terracotta';
+        const badgeLabel = b.fit === 'works' ? 'Works great' : b.fit === 'okay' ? 'Okay' : 'Skip';
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between gap-2 px-3 py-1.5 rounded-xl bg-surface border border-borderWarm';
+        row.innerHTML = `
+          <div class="min-w-0">
+            <span class="font-semibold text-charcoal">${b.name}</span>
+            ${b.macros ? `<span class="text-muted"> &bull; ${b.macros}</span>` : ''}
+            ${b.note ? `<span class="block text-[10px] text-muted">${b.note}</span>` : ''}
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${badgeColor}">${badgeLabel}</span>
+            <button type="button" class="text-muted hover:text-terracotta" title="Remove">&times;</button>
+          </div>
+        `;
+        row.querySelector('button').addEventListener('click', () => {
+          proteinBrands.splice(realIdx, 1);
+          try { localStorage.setItem(PROT_BRAND_KEY, JSON.stringify(proteinBrands)); } catch (err) {}
+          renderProteinBrands();
+        });
+        list.appendChild(row);
+      });
+    }
+
+    document.getElementById('protein-brand-save-btn')?.addEventListener('click', () => {
+      const nameEl = document.getElementById('protein-brand-name');
+      const macrosEl = document.getElementById('protein-brand-macros');
+      const fitEl = document.getElementById('protein-brand-fit');
+      const noteEl = document.getElementById('protein-brand-note');
+      const badge = document.getElementById('protein-brand-saved-badge');
+      const name = (nameEl?.value || '').trim();
+      if (!name) return;
+
+      proteinBrands.push({
+        name,
+        macros: (macrosEl?.value || '').trim(),
+        fit: fitEl?.value || 'works',
+        note: (noteEl?.value || '').trim()
+      });
+      try { localStorage.setItem(PROT_BRAND_KEY, JSON.stringify(proteinBrands)); } catch (err) {}
+      if (nameEl) nameEl.value = '';
+      if (macrosEl) macrosEl.value = '';
+      if (noteEl) noteEl.value = '';
+      if (badge) {
+        badge.textContent = 'Saved ✓';
+        setTimeout(() => { badge.textContent = ''; }, 1800);
+      }
+      renderProteinBrands();
+    });
+
+    renderProteinBrands();
+
+    // 14. Sleep Tracker & Rotating Morning Wake-Up Task
+    const SLEEP_KEY = 'gabby_korea_epik_2027_sleep_v1';
+    const MORNING_TASKS = [
+      { title: '✍️ Write or voice-record today\'s Korean Growth Journal entry', href: '#growth' },
+      { title: '🧘 Do your 2-minute Korean stretch / Danjeon breathing reset', href: '#growth' },
+      { title: '🎙️ Practice speaking today\'s Korean quote out loud', href: '#growth' }
+    ];
+
+    let sleepState = { bedtime: null, logs: [], taskIdx: 0, showTask: false };
+    try {
+      const raw = localStorage.getItem(SLEEP_KEY);
+      if (raw) sleepState = { ...sleepState, ...JSON.parse(raw) };
+    } catch (e) {}
+
+    function saveSleepState() {
+      try { localStorage.setItem(SLEEP_KEY, JSON.stringify(sleepState)); } catch (e) {}
+    }
+
+    function renderSleepUI() {
+      const statusEl = document.getElementById('sleep-status-text');
+      const bedBtn = document.getElementById('sleep-bed-btn');
+      const wakeBtn = document.getElementById('sleep-wake-btn');
+      const taskCard = document.getElementById('sleep-morning-task-card');
+      const taskTitle = document.getElementById('sleep-morning-task-title');
+      const taskLink = document.getElementById('sleep-morning-task-link');
+      const historyEl = document.getElementById('sleep-history-list');
+      if (!statusEl || !bedBtn || !wakeBtn) return;
+
+      if (sleepState.bedtime) {
+        const bedStr = new Date(sleepState.bedtime).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+        statusEl.textContent = `Sleep time active 🌙 — went to bed at ${bedStr}. Tap "I'm Awake" when you wake up.`;
+        bedBtn.classList.add('hidden');
+        wakeBtn.classList.remove('hidden');
+      } else {
+        statusEl.textContent = 'Ready when you are — tap when heading to bed.';
+        bedBtn.classList.remove('hidden');
+        wakeBtn.classList.add('hidden');
+      }
+
+      if (taskCard && sleepState.showTask) {
+        const t = MORNING_TASKS[sleepState.taskIdx % MORNING_TASKS.length];
+        taskTitle.textContent = t.title;
+        taskLink.href = t.href;
+        taskCard.classList.remove('hidden');
+      } else if (taskCard) {
+        taskCard.classList.add('hidden');
+      }
+
+      if (historyEl) {
+        historyEl.innerHTML = '';
+        if (sleepState.logs.length === 0) {
+          historyEl.innerHTML = '<p class="text-cream/50 italic">No sleep nights logged yet.</p>';
+        } else {
+          sleepState.logs.slice().reverse().slice(0, 5).forEach(entry => {
+            const p = document.createElement('p');
+            p.className = 'flex justify-between border-t border-white/10 pt-1';
+            p.innerHTML = `<span>${entry.date}</span><span class="text-camel font-semibold">${entry.duration}</span>`;
+            historyEl.appendChild(p);
+          });
+        }
+      }
+    }
+
+    document.getElementById('sleep-bed-btn')?.addEventListener('click', () => {
+      sleepState.bedtime = Date.now();
+      sleepState.showTask = false;
+      saveSleepState();
+      renderSleepUI();
+    });
+
+    document.getElementById('sleep-wake-btn')?.addEventListener('click', () => {
+      if (!sleepState.bedtime) return;
+      const mins = Math.max(1, Math.round((Date.now() - sleepState.bedtime) / 60000));
+      const hrs = Math.floor(mins / 60);
+      const remMins = mins % 60;
+      const dateStr = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+      sleepState.logs.push({ date: dateStr, duration: `${hrs}h ${remMins}m` });
+      sleepState.bedtime = null;
+      sleepState.showTask = true;
+      sleepState.taskIdx = (sleepState.taskIdx + 1) % MORNING_TASKS.length;
+      saveSleepState();
+      renderSleepUI();
+    });
+
+    document.getElementById('sleep-task-dismiss-btn')?.addEventListener('click', () => {
+      sleepState.showTask = false;
+      saveSleepState();
+      renderSleepUI();
+    });
+
+    renderSleepUI();
+
+    // 15. Sleep Wind-Down Tricks (American + Korean)
+    const SLEEP_TRICKS = [
+      { title: '4-7-8 Breathing (Classic)', desc: 'Inhale quietly through your nose for 4 seconds, hold for 7, and exhale slowly through your mouth for 8. Repeat 4 times to slow your heart rate.' },
+      { title: '다리 붓기 빼기 (Legs Up the Wall)', desc: 'Korean evening ritual: rest your legs straight up against the wall for 5 minutes to drain tension and calm your nervous system before bed.' },
+      { title: 'Warm Barley Tea / 보리차 (Bori-cha)', desc: 'A caffeine-free Korean staple before sleep—sipping something warm signals your body that it is time to wind down.' },
+      { title: 'Brain Dump on Paper', desc: 'Write down everything swirling in your head (packing, editing, appointments) for 2 minutes so your brain stops looping once the lights go off.' },
+      { title: 'Cool Room + Foot Warmth', desc: 'Keep your room slightly cool and wear cozy socks—warm feet help your core body temperature drop so you fall asleep faster.' }
+    ];
+    let sleepTrickIdx = 0;
+
+    document.getElementById('sleep-trick-btn')?.addEventListener('click', () => {
+      sleepTrickIdx = (sleepTrickIdx + 1) % SLEEP_TRICKS.length;
+      const trick = SLEEP_TRICKS[sleepTrickIdx];
+      document.getElementById('sleep-trick-title').textContent = trick.title;
+      document.getElementById('sleep-trick-desc').textContent = trick.desc;
+    });
+
+    // 16. YouTube Video Tracker (Pre-Korea & In-Korea, Add / Edit / Delete)
+    const YT_STORAGE_KEY = 'gabby_korea_epik_2027_youtube_v1';
+    const DEFAULT_YT_VIDEOS = [
+      {
+        id: 'yt_1',
+        title: 'Get to Know Me (Moving to Korea!)',
+        era: 'Pre-Korea',
+        status: 'Editing',
+        date: '2027-01-01',
+        notes: 'Finish editing tonight for tomorrow\'s upload! Goal: 1 video per week.'
+      }
+    ];
+
+    let ytVideos = [];
+    let ytFilter = 'All';
+
+    try {
+      const savedYt = localStorage.getItem(YT_STORAGE_KEY);
+      ytVideos = savedYt ? JSON.parse(savedYt) : DEFAULT_YT_VIDEOS;
+    } catch (e) {
+      ytVideos = DEFAULT_YT_VIDEOS;
+    }
+
+    function saveYtVideos() {
+      try { localStorage.setItem(YT_STORAGE_KEY, JSON.stringify(ytVideos)); } catch (e) {}
+    }
+
+    function resetYtForm() {
+      document.getElementById('yt-edit-id').value = '';
+      document.getElementById('yt-form').reset();
+      document.getElementById('yt-form-mode').textContent = 'Add Video Idea';
+      document.getElementById('yt-submit-btn').textContent = 'Save Video Plan';
+      document.getElementById('yt-cancel-edit').classList.add('hidden');
+    }
+
+    function renderYtVideos() {
+      const list = document.getElementById('yt-videos-list');
+      const badge = document.getElementById('yt-count-badge');
+      if (!list) return;
+
+      const filtered = ytFilter === 'All' ? ytVideos : ytVideos.filter(v => v.era === ytFilter);
+      if (badge) badge.textContent = `${filtered.length} ${filtered.length === 1 ? 'Video' : 'Videos'}`;
+
+      list.innerHTML = '';
+      if (filtered.length === 0) {
+        list.innerHTML = '<div class="bg-surface border border-borderWarm rounded-3xl p-8 text-center text-xs text-muted shadow-editorial">No videos in this view yet—add your next weekly video on the left!</div>';
+        return;
+      }
+
+      const statusColors = {
+        Idea: 'bg-cream text-muted border border-borderWarm',
+        Filming: 'bg-camel/25 text-charcoal',
+        Editing: 'bg-terracotta/15 text-terracotta',
+        Scheduled: 'bg-sage/20 text-sage',
+        Posted: 'bg-sage text-white'
+      };
+
+      filtered.forEach(video => {
+        const card = document.createElement('article');
+        card.className = 'bg-surface border border-borderWarm rounded-3xl p-5 shadow-editorial space-y-2.5';
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-cream border border-borderWarm text-charcoal">${video.era}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider ${statusColors[video.status] || statusColors.Idea}">${video.status}</span>
+            </div>
+            <div class="flex items-center gap-3 text-xs">
+              <button type="button" class="yt-edit-btn text-sage font-medium hover:underline">Edit</button>
+              <button type="button" class="yt-del-btn text-muted hover:text-terracotta">Delete</button>
+            </div>
+          </div>
+          <h3 class="font-editorial text-xl font-medium text-charcoal leading-snug">${video.title}</h3>
+          ${video.date ? `<p class="text-[11px] text-terracotta font-medium">Target Date: ${video.date}</p>` : ''}
+          ${video.notes ? `<p class="text-xs text-muted leading-relaxed whitespace-pre-line">${video.notes}</p>` : ''}
+        `;
+
+        card.querySelector('.yt-edit-btn').addEventListener('click', () => {
+          document.getElementById('yt-edit-id').value = video.id;
+          document.getElementById('yt-title').value = video.title;
+          document.getElementById('yt-era').value = video.era;
+          document.getElementById('yt-status').value = video.status;
+          document.getElementById('yt-date').value = video.date || '';
+          document.getElementById('yt-notes').value = video.notes || '';
+          document.getElementById('yt-form-mode').textContent = 'Editing Video';
+          document.getElementById('yt-submit-btn').textContent = 'Update Video Plan';
+          document.getElementById('yt-cancel-edit').classList.remove('hidden');
+          document.getElementById('yt-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+
+        card.querySelector('.yt-del-btn').addEventListener('click', () => {
+          ytVideos = ytVideos.filter(v => v.id !== video.id);
+          saveYtVideos();
+          renderYtVideos();
+        });
+
+        list.appendChild(card);
+      });
+    }
+
+    document.getElementById('yt-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const editId = document.getElementById('yt-edit-id').value;
+      const entry = {
+        id: editId || `yt_${Date.now()}`,
+        title: document.getElementById('yt-title').value.trim(),
+        era: document.getElementById('yt-era').value,
+        status: document.getElementById('yt-status').value,
+        date: document.getElementById('yt-date').value,
+        notes: document.getElementById('yt-notes').value.trim()
+      };
+      if (!entry.title) return;
+
+      if (editId) {
+        ytVideos = ytVideos.map(v => v.id === editId ? entry : v);
+      } else {
+        ytVideos.unshift(entry);
+      }
+      saveYtVideos();
+      resetYtForm();
+      renderYtVideos();
+    });
+
+    document.getElementById('yt-cancel-edit')?.addEventListener('click', resetYtForm);
+
+    document.querySelectorAll('#yt-filter-tabs button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ytFilter = btn.getAttribute('data-yt-filter');
+        document.querySelectorAll('#yt-filter-tabs button').forEach(b => {
+          const active = b.getAttribute('data-yt-filter') === ytFilter;
+          b.className = active
+            ? 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-charcoal text-cream transition'
+            : 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-cream text-muted border border-borderWarm hover:text-charcoal transition';
+        });
+        renderYtVideos();
+      });
+    });
+
+    renderYtVideos();
+  </script>
+</body>
+</html>
